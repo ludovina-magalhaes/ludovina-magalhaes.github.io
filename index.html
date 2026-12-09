@@ -1,170 +1,463 @@
 
-<section id="projects" class="projects-section">
+<!DOCTYPE html>
+<html lang="en">
 
-    <h2>Featured Projects</h2>
+<head>
+    <meta charset="UTF-8">
 
-    <p class="section-description">
-        Data Engineering, Analytics Engineering & Business Analytics
-    </p>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-    <div class="projects-grid">
+    <meta name="description"
+          content="Ludovina Magalhães - Data Engineer and Analytics Engineer Portfolio">
 
-        <!-- EcoGeres Analytics -->
+    <title>Ludovina Magalhães | Data & Analytics Engineer</title>
 
-        <article class="project-card">
+    <link rel="stylesheet" href="style.css">
+</head>
 
-            <span class="project-category">
-                Analytics Engineering
-            </span>
+<body>
 
-            <span class="project-status">
-                In development
-            </span>
+    <!-- NAVIGATION -->
 
-            <h3>EcoGerês Analytics</h3>
+    <header class="header">
 
-            <p>
-                End-to-end analytics platform for a fictional
-                sustainable tourism marketplace in Peneda-Gerês
-                National Park, Portugal.
-            </p>
+        <nav class="navbar">
 
-            <p>
-                Designed to transform synthetic data into reliable
-                analytical models and business intelligence solutions.
-            </p>
+            <a href="#home" class="logo">LM.</a>
 
-            <div class="project-metrics">
-                <span>16,785 records</span>
-                <span>9 source tables</span>
-                <span>69 staging tests</span>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
             </div>
 
-            <h4>Architecture</h4>
+        </nav>
 
-            <p class="architecture">
-                Python → BigQuery → dbt Core → Power BI
+    </header>
+
+
+    <!-- HOME -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <img src="foto.jpg"
+                 alt="Ludovina Magalhães"
+                 class="profile-photo">
+
+            <h1>Ludovina Magalhães</h1>
+
+            <h2>Data Engineer | Analytics Engineer</h2>
+
+            <p>
+                Building reliable data pipelines, analytical models
+                and business intelligence solutions.
             </p>
 
-            <div class="tech-stack">
-                <span>Python</span>
-                <span>BigQuery</span>
-                <span>dbt Core</span>
-                <span>SQL</span>
-                <span>uv</span>
-                <span>Power BI</span>
+            <div class="hero-buttons">
+
+                <a href="#projects" class="btn">
+                    View My Projects
+                </a>
+
+                <a href="https://github.com/ludovina-magalhaes"
+                   class="btn"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+                <a href="https://www.linkedin.com/in/ludovina-magalhaes/"
+                   class="btn"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+
             </div>
 
-            <a class="project-link"
-               href="https://github.com/ludovina-magalhaes/EcoGeres_Analytics"
-               target="_blank"
-               rel="noopener noreferrer">
-                View Project on GitHub
-            </a>
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT ME -->
+
+    <section id="about" class="about-section">
+
+        <h2>About Me</h2>
+
+        <p>
+            I hold a degree in Management Informatics and focus
+            on Data Engineering and Analytics Engineering.
+        </p>
+
+        <p>
+            My background combines business operations,
+            process optimization and data analysis.
+        </p>
+
+        <p>
+            I develop end-to-end data solutions, from data ingestion
+            and transformation to dimensional modeling, data quality
+            and business intelligence.
+        </p>
+
+        <p>
+            My main interests include cloud data platforms,
+            automated data pipelines, analytics engineering
+            and data-driven decision-making.
+        </p>
+
+    </section>
+
+
+    <!-- TECHNICAL SKILLS -->
+
+    <section id="skills" class="skills-section">
+
+        <h2>Technical Skills</h2>
+
+        <div class="skills-grid">
+
+            <article class="skill-card">
+
+                <h3>Programming & Development</h3>
+
+                <div class="tech-stack">
+                    <span>Python</span>
+                    <span>SQL</span>
+                    <span>Git</span>
+                    <span>GitHub</span>
+                    <span>VS Code</span>
+                    <span>uv</span>
+                </div>
+
+            </article>
+
+            <article class="skill-card">
+
+                <h3>Data Engineering</h3>
+
+                <div class="tech-stack">
+                    <span>Apache Airflow</span>
+                    <span>Docker</span>
+                    <span>Astro</span>
+                    <span>ETL / ELT</span>
+                    <span>Data Pipelines</span>
+                    <span>REST APIs</span>
+                </div>
+
+            </article>
+
+            <article class="skill-card">
+
+                <h3>Analytics Engineering</h3>
+
+                <div class="tech-stack">
+                    <span>dbt Core</span>
+                    <span>Data Modeling</span>
+                    <span>Dimensional Modeling</span>
+                    <span>Data Quality</span>
+                    <span>Data Testing</span>
+                    <span>Data Warehousing</span>
+                </div>
+
+            </article>
+
+            <article class="skill-card">
+
+                <h3>Cloud & Databases</h3>
+
+                <div class="tech-stack">
+                    <span>Snowflake</span>
+                    <span>BigQuery</span>
+                    <span>Google Cloud</span>
+                    <span>PostgreSQL</span>
+                    <span>SQL Server</span>
+                </div>
+
+            </article>
+
+            <article class="skill-card">
+
+                <h3>Data Analytics & BI</h3>
+
+                <div class="tech-stack">
+                    <span>Power BI</span>
+                    <span>DAX</span>
+                    <span>Power Query</span>
+                    <span>Pandas</span>
+                    <span>NumPy</span>
+                    <span>Jupyter Notebook</span>
+                    <span>Statistics</span>
+                </div>
+
+            </article>
+
+            <article class="skill-card">
+
+                <h3>Currently Learning</h3>
+
+                <div class="tech-stack">
+                    <span>Databricks</span>
+                    <span>Apache Spark</span>
+                    <span>Microsoft Fabric</span>
+                    <span>Microsoft Azure</span>
+                    <span>CI/CD</span>
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURED PROJECTS -->
+
+    <section id="projects" class="projects-section">
+
+        <h2>Featured Projects</h2>
+
+        <p class="section-description">
+            Data Engineering, Analytics Engineering & Business Analytics
+        </p>
+
+        <div class="projects-grid">
+
+
+            <!-- ECOGERES -->
+
+            <article class="project-card">
+
+                <span class="project-category">
+                    Analytics Engineering
+                </span>
+
+                <span class="project-status">
+                    In development
+                </span>
+
+                <h3>EcoGerês Analytics</h3>
+
+                <p>
+                    End-to-end analytics platform for a fictional
+                    sustainable tourism marketplace in Peneda-Gerês
+                    National Park, Portugal.
+                </p>
+
+                <p>
+                    Designed to transform synthetic data into reliable
+                    analytical models and business intelligence solutions.
+                </p>
+
+                <div class="project-metrics">
+                    <span>16,785 records</span>
+                    <span>9 source tables</span>
+                    <span>69 staging tests</span>
+                </div>
+
+                <h4>Target Architecture</h4>
+
+                <p class="architecture">
+                    Python → BigQuery → dbt Core → Power BI
+                </p>
+
+                <div class="tech-stack">
+                    <span>Python</span>
+                    <span>BigQuery</span>
+                    <span>dbt Core</span>
+                    <span>SQL</span>
+                    <span>uv</span>
+                    <span>Power BI</span>
+                </div>
+
+                <a class="project-link"
+                   href="https://github.com/ludovina-magalhaes/EcoGeres_Analytics"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Project on GitHub
+                </a>
+
+            </article>
+
+
+            <!-- E-COMMERCE -->
+
+            <article class="project-card">
+
+                <span class="project-category">
+                    Data & Analytics Engineering
+                </span>
+
+                <h3>End-to-End E-Commerce Analytics Platform</h3>
+
+                <p>
+                    Automated ELT platform designed to transform
+                    e-commerce data into reliable business metrics
+                    for marketing, operations and finance.
+                </p>
+
+                <p>
+                    Implements cloud data warehousing, dimensional
+                    modeling, data quality testing, workflow
+                    orchestration and automated notifications.
+                </p>
+
+                <h4>Architecture</h4>
+
+                <p class="architecture">
+                    Python → Snowflake → dbt → Analytics Marts
+                </p>
+
+                <p>
+                    Orchestration: Apache Airflow, Astro and Docker.
+                </p>
+
+                <div class="tech-stack">
+                    <span>Python</span>
+                    <span>Snowflake</span>
+                    <span>dbt</span>
+                    <span>Apache Airflow</span>
+                    <span>Docker</span>
+                    <span>SQL</span>
+                    <span>Astro</span>
+                    <span>uv</span>
+                    <span>Telegram</span>
+                </div>
+
+                <a class="project-link"
+                   href="https://github.com/ludovina-magalhaes/End-to-End-E-Commerce-Analytics-Platform"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Project on GitHub
+                </a>
+
+            </article>
+
+
+            <!-- IFOOD -->
+
+            <article class="project-card">
+
+                <span class="project-category">
+                    Data Analytics & Statistics
+                </span>
+
+                <h3>iFood Exploratory Data Analysis</h3>
+
+                <p>
+                    Exploratory data analysis project focused on
+                    customer demographics, spending patterns
+                    and consumer behavior.
+                </p>
+
+                <p>
+                    Applies descriptive statistics, customer
+                    profiling and hypothesis testing to identify
+                    insights that support marketing decisions.
+                </p>
+
+                <h4>Methodology</h4>
+
+                <p class="architecture">
+                    Data Profiling → EDA → Statistical Analysis
+                    → Business Insights
+                </p>
+
+                <div class="tech-stack">
+                    <span>Python</span>
+                    <span>Jupyter Notebook</span>
+                    <span>EDA</span>
+                    <span>Descriptive Statistics</span>
+                    <span>Hypothesis Testing</span>
+                </div>
+
+                <a class="project-link"
+                   href="https://github.com/ludovina-magalhaes/EDA_Ifood"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Project on GitHub
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- EDUCATION -->
+
+    <section id="education" class="education-section">
+
+        <h2>Education</h2>
+
+        <article class="education-card">
+
+            <h3>Bachelor's Degree in Management Informatics</h3>
+
+            <p>Polytechnic Institute of Bragança, Portugal</p>
+
+            <p>2003 - 2007</p>
 
         </article>
 
+    </section>
 
-        <!-- E-Commerce Analytics Platform -->
 
-        <article class="project-card">
+    <!-- CONTACT -->
 
-            <span class="project-category">
-                Data & Analytics Engineering
-            </span>
+    <section id="contact" class="contact-section">
 
-            <h3>End-to-End E-Commerce Analytics Platform</h3>
+        <h2>Let's Connect</h2>
 
-            <p>
-                Automated ELT platform designed to transform
-                e-commerce data into reliable business metrics
-                for marketing, operations and finance.
-            </p>
+        <p>
+            Open to opportunities in Data Engineering,
+            Analytics Engineering and Data Analytics.
+        </p>
 
-            <p>
-                Implements cloud data warehousing, dimensional
-                modeling, data quality testing, workflow
-                orchestration and automated notifications.
-            </p>
+        <p>
+            Portugal | Spain | Remote Opportunities
+        </p>
 
-            <h4>Architecture</h4>
+        <div class="contact-links">
 
-            <p class="architecture">
-                Python → Snowflake → dbt → Analytics Marts
-            </p>
-
-            <p>
-                Orchestration: Apache Airflow, Astro and Docker.
-            </p>
-
-            <div class="tech-stack">
-                <span>Python</span>
-                <span>Snowflake</span>
-                <span>dbt</span>
-                <span>Apache Airflow</span>
-                <span>Docker</span>
-                <span>SQL</span>
-                <span>Astro</span>
-                <span>uv</span>
-                <span>Telegram</span>
-            </div>
-
-            <a class="project-link"
-               href="https://github.com/ludovina-magalhaes/End-to-End-E-Commerce-Analytics-Platform"
+            <a href="https://www.linkedin.com/in/ludovina-magalhaes/"
+               class="btn"
                target="_blank"
                rel="noopener noreferrer">
-                View Project on GitHub
+                LinkedIn
             </a>
 
-        </article>
-
-
-        <!-- iFood Exploratory Data Analysis -->
-
-        <article class="project-card">
-
-            <span class="project-category">
-                Data Analytics & Statistics
-            </span>
-
-            <h3>iFood Exploratory Data Analysis</h3>
-
-            <p>
-                Exploratory data analysis project focused on
-                customer demographics, spending patterns
-                and consumer behavior.
-            </p>
-
-            <p>
-                Applies descriptive statistics, customer
-                profiling and hypothesis testing to identify
-                insights that support marketing decisions.
-            </p>
-
-            <h4>Methodology</h4>
-
-            <p class="architecture">
-                Data Profiling → EDA → Statistical Analysis
-                → Business Insights
-            </p>
-
-            <div class="tech-stack">
-                <span>Python</span>
-                <span>Jupyter Notebook</span>
-                <span>EDA</span>
-                <span>Descriptive Statistics</span>
-                <span>Hypothesis Testing</span>
-            </div>
-
-            <a class="project-link"
-               href="https://github.com/ludovina-magalhaes/EDA_Ifood"
+            <a href="https://github.com/ludovina-magalhaes"
+               class="btn"
                target="_blank"
                rel="noopener noreferrer">
-                View Project on GitHub
+                GitHub
             </a>
 
-        </article>
+        </div>
 
-    </div>
+    </section>
 
-</section>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <p>
+            © 2026 Ludovina Magalhães |
+            Data & Analytics Engineering
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
