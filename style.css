@@ -1,4 +1,3 @@
-
 /* ==========================================
    GLOBAL VARIABLES
 =========================================== */
@@ -856,6 +855,150 @@ section h2 {
 
 
 /* ==========================================
+   MORE PROJECTS LINK
+=========================================== */
+
+.more-projects {
+
+    text-align: center;
+
+    color: var(--secondary);
+
+    margin-top: 40px;
+
+}
+
+.more-projects a {
+
+    font-weight: 600;
+
+}
+
+.more-projects a:hover {
+
+    color: var(--primary-hover);
+
+}
+
+
+/* ==========================================
+   EXPERIENCE (TIMELINE)
+=========================================== */
+
+.experience-section {
+
+    background: var(--background);
+
+}
+
+.timeline {
+
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    border-left: 2px solid var(--border);
+
+}
+
+.timeline-item {
+
+    position: relative;
+
+    padding: 0 0 40px 30px;
+
+}
+
+.timeline-item:last-child {
+
+    padding-bottom: 0;
+
+}
+
+.timeline-item::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: -7px;
+    top: 6px;
+
+    width: 12px;
+    height: 12px;
+
+    border-radius: 50%;
+
+    background: var(--primary);
+
+}
+
+.timeline-date {
+
+    color: var(--secondary);
+
+    font-size: 0.85rem;
+
+}
+
+.timeline-item h3 {
+
+    color: var(--text);
+
+    font-size: 1.15rem;
+
+    line-height: 1.4;
+
+    margin: 4px 0;
+
+}
+
+.timeline-company {
+
+    color: var(--primary);
+
+    font-size: 0.9rem;
+
+    margin-bottom: 10px;
+
+}
+
+.timeline-item ul {
+
+    padding-left: 18px;
+
+}
+
+.timeline-item li {
+
+    color: var(--paragraph);
+
+    font-size: 0.95rem;
+
+    margin-bottom: 6px;
+
+}
+
+
+/* ==========================================
+   EDUCATION EXTRAS
+=========================================== */
+
+.education-card .education-extra,
+.education-card .education-languages {
+
+    margin-top: 18px;
+
+    padding-top: 18px;
+
+    border-top: 1px solid var(--border);
+
+    font-size: 0.95rem;
+
+}
+
+
+/* ==========================================
    RESPONSIVE - LARGE SCREENS
 =========================================== */
 
@@ -1020,6 +1163,12 @@ section h2 {
 
     }
 
+    .timeline-item {
+
+        padding-left: 22px;
+
+    }
+
     .btn {
 
         padding: 10px 20px;
@@ -1084,4 +1233,3 @@ section h2 {
     }
 
 }
-
