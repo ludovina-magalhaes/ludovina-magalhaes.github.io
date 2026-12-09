@@ -1,5 +1,4 @@
 
-
 /* ==========================================
    GLOBAL VARIABLES
 =========================================== */
@@ -38,7 +37,7 @@
 html {
 
     scroll-behavior: smooth;
-    scroll-padding-top: 110px;
+    scroll-padding-top: 100px;
 
 }
 
@@ -73,7 +72,7 @@ img {
 
 section {
 
-    padding: 85px 6%;
+    padding: 80px 5%;
 
 }
 
@@ -81,8 +80,9 @@ section h2 {
 
     text-align: center;
     font-size: clamp(1.7rem, 3vw, 2.3rem);
-    margin-bottom: 30px;
     font-weight: 700;
+
+    margin-bottom: 30px;
 
 }
 
@@ -91,18 +91,9 @@ section h2 {
     text-align: center;
     color: var(--secondary);
     font-size: 1rem;
-    margin-bottom: 45px;
 
-}
+    margin-bottom: 40px;
 
-.project-image {
-    display: block;
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-    object-position: center;
-    border-radius: 10px;
-    margin-bottom: 20px;
 }
 
 
@@ -116,7 +107,7 @@ section h2 {
     top: 0;
     z-index: 1000;
 
-    background: #0b1120;
+    background: var(--background);
     border-bottom: 1px solid var(--border);
 
 }
@@ -175,7 +166,7 @@ section h2 {
 
     text-align: center;
 
-    padding: 90px 6%;
+    padding: 65px 5%;
 
     background: radial-gradient(
         ellipse at center,
@@ -196,10 +187,11 @@ section h2 {
 
     display: block;
 
-    width: 170px;
-    height: 170px;
+    width: 180px;
+    height: 180px;
 
     border-radius: 50%;
+
     object-fit: cover;
     object-position: center;
 
@@ -215,16 +207,16 @@ section h2 {
 
     font-size: clamp(2.2rem, 5vw, 3.8rem);
     line-height: 1.2;
+    font-weight: 700;
 
     margin-bottom: 20px;
-
-    font-weight: 700;
 
 }
 
 .hero h2 {
 
     color: var(--primary);
+
     font-size: clamp(1.4rem, 3vw, 2rem);
 
     margin-bottom: 25px;
@@ -234,6 +226,7 @@ section h2 {
 .hero p {
 
     color: var(--secondary);
+
     font-size: 1.1rem;
 
     max-width: 750px;
@@ -263,9 +256,11 @@ section h2 {
     display: inline-block;
 
     border: 1px solid var(--primary);
+
     color: var(--primary);
 
     padding: 12px 25px;
+
     border-radius: 7px;
 
     font-size: 0.95rem;
@@ -321,12 +316,13 @@ section h2 {
 
 .about-content p {
 
-    margin: 18px auto;
-
     color: var(--paragraph);
 
     text-align: center;
+
     font-size: 1.02rem;
+
+    margin: 18px auto;
 
 }
 
@@ -350,6 +346,7 @@ section h2 {
     gap: 24px;
 
     max-width: 1400px;
+
     margin: 0 auto;
 
 }
@@ -361,6 +358,7 @@ section h2 {
     background: var(--surface);
 
     border: 1px solid var(--border);
+
     border-radius: 12px;
 
     padding: 28px;
@@ -380,6 +378,7 @@ section h2 {
 .skill-card:hover {
 
     transform: translateY(-4px);
+
     border-color: var(--primary);
 
 }
@@ -387,11 +386,17 @@ section h2 {
 .skill-card h3 {
 
     color: var(--primary);
+
     font-size: 1.1rem;
 
     margin-bottom: 18px;
 
 }
+
+
+/* ==========================================
+   TECHNOLOGY TAGS
+=========================================== */
 
 .tech-stack {
 
@@ -400,13 +405,14 @@ section h2 {
 
     gap: 8px;
 
-    margin: 15px 0 20px;
+    margin: 15px 0 22px;
 
 }
 
 .tech-stack span {
 
     background: var(--border);
+
     color: var(--text);
 
     padding: 6px 12px;
@@ -437,6 +443,7 @@ section h2 {
     gap: 25px;
 
     max-width: 1400px;
+
     margin: 0 auto;
 
     align-items: stretch;
@@ -444,7 +451,9 @@ section h2 {
 }
 
 
-/* PROJECT CARD */
+/* ==========================================
+   PROJECT CARDS
+=========================================== */
 
 .project-card {
 
@@ -453,9 +462,12 @@ section h2 {
 
     min-width: 0;
 
+    padding: 0;
+
     background: var(--surface);
 
     border: 1px solid var(--border);
+
     border-radius: 14px;
 
     overflow: hidden;
@@ -469,28 +481,29 @@ section h2 {
 
 .project-card:hover {
 
-    transform: translateY(-6px);
+    transform: translateY(-5px);
 
     border-color: var(--primary);
 
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
 
 }
 
 
-/* PROJECT IMAGE */
+/* ==========================================
+   PROJECT IMAGES
+=========================================== */
 
-.project-image {
+.project-image-wrapper {
 
-    display: block;
+    position: relative;
 
     width: 100%;
-    height: auto;
+    height: 220px;
 
-    aspect-ratio: 16 / 9;
+    flex-shrink: 0;
 
-    object-fit: cover;
-    object-position: center;
+    overflow: hidden;
 
     background: var(--surface-light);
 
@@ -498,8 +511,39 @@ section h2 {
 
 }
 
+.project-image {
 
-/* PROJECT CONTENT */
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    max-width: none;
+
+    object-fit: cover;
+    object-position: center;
+
+    margin: 0;
+    padding: 0;
+
+    border: none;
+
+    border-radius: 0;
+
+    transition: transform 0.4s ease;
+
+}
+
+.project-card:hover .project-image {
+
+    transform: scale(1.04);
+
+}
+
+
+/* ==========================================
+   PROJECT CONTENT
+=========================================== */
 
 .project-content {
 
@@ -508,7 +552,21 @@ section h2 {
 
     flex: 1;
 
-    padding: 26px;
+    padding: 25px;
+
+}
+
+.project-labels {
+
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+
+    gap: 8px;
+
+    min-height: 32px;
+
+    margin-bottom: 8px;
 
 }
 
@@ -520,24 +578,24 @@ section h2 {
     font-weight: 600;
 
     text-transform: uppercase;
-    letter-spacing: 1px;
+
+    letter-spacing: 0.8px;
 
 }
 
 .project-status {
 
-    align-self: flex-start;
-
     background: #422006;
+
     color: var(--warning);
 
     border-radius: 5px;
 
-    padding: 5px 10px;
+    padding: 4px 9px;
 
-    font-size: 0.75rem;
+    font-size: 0.7rem;
 
-    margin-top: 12px;
+    white-space: nowrap;
 
 }
 
@@ -548,7 +606,9 @@ section h2 {
 
     color: var(--text);
 
-    margin: 18px 0 15px;
+    margin: 12px 0 18px;
+
+    overflow-wrap: break-word;
 
 }
 
@@ -558,7 +618,7 @@ section h2 {
 
     font-size: 0.95rem;
 
-    margin: 20px 0 10px;
+    margin: 18px 0 10px;
 
 }
 
@@ -574,7 +634,9 @@ section h2 {
 }
 
 
-/* PROJECT METRICS */
+/* ==========================================
+   PROJECT METRICS
+=========================================== */
 
 .project-metrics {
 
@@ -592,13 +654,13 @@ section h2 {
 
     display: flex;
     flex-direction: column;
-
     justify-content: center;
     align-items: center;
 
     background: var(--background);
 
     border: 1px solid var(--border);
+
     border-radius: 7px;
 
     padding: 12px 5px;
@@ -611,7 +673,7 @@ section h2 {
 
     color: var(--primary);
 
-    font-size: 1.2rem;
+    font-size: 1.15rem;
     font-weight: 700;
 
 }
@@ -625,13 +687,16 @@ section h2 {
 }
 
 
-/* PROJECT ARCHITECTURE */
+/* ==========================================
+   PROJECT ARCHITECTURE
+=========================================== */
 
 .architecture {
 
     background: var(--background);
 
     border-left: 3px solid var(--primary);
+
     border-radius: 5px;
 
     padding: 14px;
@@ -639,6 +704,7 @@ section h2 {
     color: var(--paragraph);
 
     font-family: Consolas, monospace;
+
     font-size: 0.85rem;
 
     line-height: 1.8;
@@ -648,7 +714,9 @@ section h2 {
 }
 
 
-/* PROJECT LINK */
+/* ==========================================
+   PROJECT LINKS
+=========================================== */
 
 .project-link {
 
@@ -661,6 +729,7 @@ section h2 {
     text-align: center;
 
     border: 1px solid var(--primary);
+
     border-radius: 7px;
 
     color: var(--primary);
@@ -677,6 +746,7 @@ section h2 {
 .project-link:hover {
 
     background: var(--primary);
+
     color: var(--background);
 
 }
@@ -697,11 +767,13 @@ section h2 {
     max-width: 850px;
 
     margin: 0 auto;
+
     padding: 35px;
 
     background: var(--background);
 
     border: 1px solid var(--border);
+
     border-radius: 12px;
 
     text-align: center;
@@ -729,6 +801,7 @@ section h2 {
 .education-card .education-date {
 
     color: var(--secondary);
+
     font-size: 0.9rem;
 
 }
@@ -776,7 +849,23 @@ section h2 {
     text-align: center;
 
     color: var(--secondary);
+
     font-size: 0.85rem;
+
+}
+
+
+/* ==========================================
+   RESPONSIVE - LARGE SCREENS
+=========================================== */
+
+@media (min-width: 1600px) {
+
+    .project-image-wrapper {
+
+        height: 250px;
+
+    }
 
 }
 
@@ -823,7 +912,7 @@ section h2 {
 
     html {
 
-        scroll-padding-top: 140px;
+        scroll-padding-top: 130px;
 
     }
 
@@ -855,14 +944,14 @@ section h2 {
 
         min-height: 75vh;
 
-        padding: 60px 5%;
+        padding: 50px 5%;
 
     }
 
     .profile-photo {
 
-        width: 135px;
-        height: 135px;
+        width: 140px;
+        height: 140px;
 
         margin-bottom: 25px;
 
@@ -907,6 +996,12 @@ section h2 {
 
     }
 
+    .project-image-wrapper {
+
+        height: 220px;
+
+    }
+
     .project-content {
 
         padding: 22px;
@@ -935,7 +1030,40 @@ section h2 {
 
 
 /* ==========================================
-   REDUCED MOTION
+   RESPONSIVE - SMALL MOBILE
+=========================================== */
+
+@media (max-width: 380px) {
+
+    .project-image-wrapper {
+
+        height: 180px;
+
+    }
+
+    .project-content {
+
+        padding: 18px;
+
+    }
+
+    .metric strong {
+
+        font-size: 1rem;
+
+    }
+
+    .metric span {
+
+        font-size: 0.65rem;
+
+    }
+
+}
+
+
+/* ==========================================
+   ACCESSIBILITY - REDUCED MOTION
 =========================================== */
 
 @media (prefers-reduced-motion: reduce) {
@@ -956,3 +1084,4 @@ section h2 {
     }
 
 }
+
