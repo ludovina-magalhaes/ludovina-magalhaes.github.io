@@ -37,6 +37,7 @@
                 <a href="#about">About</a>
                 <a href="#skills">Skills</a>
                 <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
                 <a href="#education">Education</a>
                 <a href="#contact">Contact</a>
 
@@ -99,6 +100,18 @@
 
                     </a>
 
+                    <!-- CV: put the PDF in the same folder as index.html,
+                         then remove these comment marks to show the button.
+                    <a href="./Ludovina_Magalhaes_CV.pdf"
+                       class="btn"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        Download CV
+
+                    </a>
+                    -->
+
                 </div>
 
             </div>
@@ -116,19 +129,14 @@
 
             <div class="about-content">
 
-              <p>I hold a degree in Management Information Systems (Informática de Gestão) and specialise in Analytics Engineering.</p>
+                <p>I hold a degree in Management Informatics and specialize in Analytics Engineering.</p>
 
-<p>Before moving into data, I worked in business operations and process optimisation across several industries. That experience taught me that data is only useful when someone trusts it enough to make a decision with it. So that's what I build: reliable, well-structured, documented datasets instead of raw tables nobody understands.</p>
+                <p>Before moving into data, I spent over 15 years in business operations, administration and payroll in Portugal and Spain, where I was already using SQL, Excel and Power BI to fix process problems. That experience taught me that data is only useful when someone trusts it enough to make a decision with it.</p>
 
-<p>I build end-to-end analytics solutions: ingestion, transformation, dimensional modelling, data quality testing and business intelligence.</p>
+                <p>So that's what I build: end-to-end analytics solutions, from ingestion and transformation to dimensional modeling, data quality testing and business intelligence, that turn raw data into reliable, documented datasets.</p>
 
-<p>EcoGerês Analytics: a fictional sustainable tourism marketplace in Peneda-Gerês, Portugal. I generated the data with Python, loaded it into BigQuery and am modelling it in layers with dbt Core (staging, core, marts), with tests at every step. The final layer is a Power BI dashboard.</p>
+                <p>I'm especially interested in cloud data platforms, automated pipelines, analytical modeling and sustainable data architectures.</p>
 
-<p>End-to-End E-Commerce Analytics Platform: an e-commerce pipeline built with Snowflake, dbt and Airflow, from ingestion to orchestration.</p>
-
-<p>I'm especially interested in cloud data platforms, automated pipelines, analytical modelling and sustainable data architectures.</p>
-
-<p>Stack: SQL · Python · dbt Core · BigQuery · Snowflake · Airflow · Power BI/DAX · Git</p>
             </div>
 
         </section>
@@ -159,9 +167,9 @@
 
                         <span>Python</span>
                         <span>SQL</span>
+                        <span>SQLAlchemy</span>
+                        <span>Faker</span>
                         <span>Git</span>
-                        <span>GitHub</span>
-                        <span>VS Code</span>
                         <span>uv</span>
 
                     </div>
@@ -180,8 +188,8 @@
                         <span>Apache Airflow</span>
                         <span>Docker</span>
                         <span>Astro</span>
+                        <span>GitHub Actions</span>
                         <span>ETL / ELT</span>
-                        <span>Data Pipelines</span>
                         <span>REST APIs</span>
 
                     </div>
@@ -198,11 +206,9 @@
                     <div class="tech-stack">
 
                         <span>dbt Core</span>
-                        <span>Data Modeling</span>
                         <span>Dimensional Modeling</span>
-                        <span>Data Quality</span>
-                        <span>Data Testing</span>
-                        <span>Data Warehousing</span>
+                        <span>Layered Modeling</span>
+                        <span>Data Quality Testing</span>
                         <span>Data Documentation</span>
 
                     </div>
@@ -210,19 +216,17 @@
                 </article>
 
 
-                <!-- CLOUD & DATABASES -->
+                <!-- CLOUD & DATA WAREHOUSES -->
 
                 <article class="skill-card">
 
-                    <h3>Cloud & Databases</h3>
+                    <h3>Cloud & Data Warehouses</h3>
 
                     <div class="tech-stack">
 
                         <span>Snowflake</span>
                         <span>BigQuery</span>
                         <span>Google Cloud</span>
-                        <span>PostgreSQL</span>
-                        <span>SQL Server</span>
 
                     </div>
 
@@ -240,11 +244,11 @@
                         <span>Power BI</span>
                         <span>DAX</span>
                         <span>Power Query</span>
+                        <span>Excel</span>
                         <span>Pandas</span>
                         <span>NumPy</span>
-                        <span>Jupyter Notebook</span>
-                        <span>Statistics</span>
                         <span>Exploratory Data Analysis</span>
+                        <span>Statistics</span>
 
                     </div>
 
@@ -280,7 +284,7 @@
 
                         <img
                             src="./Peneda-Geres_1024x1024.avif"
-                            alt="Peneda-Geres National Park, Portugal"
+                            alt="Peneda-Gerês National Park, Portugal"
                             class="project-image"
                             loading="lazy">
 
@@ -295,7 +299,7 @@
                             </span>
 
                             <span class="project-status">
-                                In development
+                                Staging done · Core in progress
                             </span>
 
                         </div>
@@ -309,9 +313,10 @@
                         </p>
 
                         <p>
-                            Designed to transform synthetic data
-                            into reliable analytical models and
-                            business intelligence solutions.
+                            Synthetic data generated from scratch in
+                            Python, loaded into BigQuery and modeled
+                            in layers with dbt Core (staging, core,
+                            marts), with tests at every step.
                         </p>
 
                         <div class="project-metrics">
@@ -405,18 +410,43 @@
                         </h3>
 
                         <p>
-                            Automated ELT platform designed to
-                            transform e-commerce data into reliable
-                            business metrics for marketing,
-                            operations and finance.
+                            Automated ELT platform that turns
+                            e-commerce data into reliable business
+                            metrics for marketing, operations and
+                            finance.
                         </p>
 
                         <p>
-                            Implements cloud data warehousing,
-                            dimensional modeling, data quality
-                            testing, workflow orchestration and
-                            automated notifications.
+                            Ingestion into Snowflake with SQLAlchemy,
+                            layered dbt models, orchestration with
+                            Airflow and Telegram alerts when a run
+                            fails or finishes.
                         </p>
+
+                        <div class="project-metrics">
+
+                            <div class="metric">
+
+                                <strong>100K+</strong>
+                                <span>Transactions</span>
+
+                            </div>
+
+                            <div class="metric">
+
+                                <strong>3</strong>
+                                <span>dbt layers</span>
+
+                            </div>
+
+                            <div class="metric">
+
+                                <strong>Docker</strong>
+                                <span>Containerized</span>
+
+                            </div>
+
+                        </div>
 
                         <h4>Architecture</h4>
 
@@ -426,13 +456,6 @@
 
                         </div>
 
-                        <h4>Orchestration</h4>
-
-                        <p>
-                            Apache Airflow, Astro and Docker,
-                            with automated Telegram notifications.
-                        </p>
-
                         <h4>Technologies</h4>
 
                         <div class="tech-stack">
@@ -441,10 +464,9 @@
                             <span>Snowflake</span>
                             <span>dbt Core</span>
                             <span>Apache Airflow</span>
+                            <span>Astro</span>
                             <span>Docker</span>
                             <span>SQL</span>
-                            <span>Astro</span>
-                            <span>uv</span>
                             <span>Telegram</span>
 
                         </div>
@@ -465,6 +487,7 @@
 
                 <!-- ==================================
                      IFOOD EXPLORATORY DATA ANALYSIS
+                     (to be replaced by Airbnb Porto)
                 =================================== -->
 
                 <article class="project-card">
@@ -492,16 +515,15 @@
                         <h3>iFood Exploratory Data Analysis</h3>
 
                         <p>
-                            Exploratory data analysis project
-                            focused on customer demographics,
-                            spending patterns and consumer behavior.
+                            Exploratory data analysis focused on
+                            customer demographics, spending patterns
+                            and consumer behavior.
                         </p>
 
                         <p>
-                            Applies descriptive statistics,
-                            customer profiling and hypothesis
-                            testing to identify insights that
-                            support marketing decisions.
+                            Applies descriptive statistics, customer
+                            profiling and hypothesis testing to find
+                            insights that support marketing decisions.
                         </p>
 
                         <h4>Methodology</h4>
@@ -540,7 +562,20 @@
 
             </div>
 
+            <p class="more-projects">
+
+                More projects, including a BigMart sales pipeline and an
+                Airflow API pipeline, on
+
+                <a href="https://github.com/ludovina-magalhaes?tab=repositories"
+                   target="_blank"
+                   rel="noopener noreferrer">GitHub ↗</a>
+
+            </p>
+
         </section>
+
+
 
 
         <!-- ==========================================
@@ -562,7 +597,17 @@
                 </p>
 
                 <p class="education-date">
-                    2003 - 2007
+                    2003 – 2007
+                </p>
+
+                <p class="education-extra">
+                    Erasmus exchange in Economics and Business
+                    Administration · Dunărea de Jos University of
+                    Galați, Romania (2007 – 2008)
+                </p>
+
+                <p class="education-languages">
+                    Portuguese (native) · Spanish (fluent) · English (intermediate)
                 </p>
 
             </article>
@@ -579,15 +624,22 @@
             <h2>Let's Connect</h2>
 
             <p>
-                Open to opportunities in Analytics Engineering
-                and Data Analytics.
+                Open to Analytics Engineering and Data
+                Engineering roles.
             </p>
 
             <p>
-                Portugal | Spain | Remote Opportunities
+                Based in Madrid · Spain | Portugal | Remote
             </p>
 
             <div class="contact-links">
+
+                <a href="mailto:lagmagalhaes@gmail.com"
+                   class="btn btn-primary">
+
+                    Email Me
+
+                </a>
 
                 <a href="https://www.linkedin.com/in/ludovina-magalhaes/"
                    class="btn"
