@@ -94,7 +94,21 @@ section h2 {
     margin-bottom: 40px;
 
 }
+    <!-- Centra os cartões de projeto (2 projetos) -->
+    <style>
+        #projects .projects-grid {
+            display: flex !important;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+        }
 
+        #projects .project-card {
+            flex: 0 1 460px;
+            max-width: 460px;
+            width: 100%;
+        }
+    </style>
 
 /* ==========================================
    NAVIGATION
