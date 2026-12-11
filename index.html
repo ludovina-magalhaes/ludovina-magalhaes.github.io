@@ -20,10 +20,17 @@
 
     <!-- Centra os cartões de projeto (2 projetos) -->
     <style>
-        .projects-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 460px));
+        #projects .projects-grid {
+            display: flex !important;
+            flex-wrap: wrap;
             justify-content: center;
+            gap: 2rem;
+        }
+
+        #projects .project-card {
+            flex: 0 1 460px;
+            max-width: 460px;
+            width: 100%;
         }
     </style>
 
