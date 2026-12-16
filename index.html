@@ -18,7 +18,6 @@
 
     <link rel="stylesheet" href="./style.css">
 
-    <!-- Centra os cartões de projeto (2 projetos) -->
     <style>
         #projects .projects-grid {
             display: flex !important;
@@ -61,7 +60,6 @@
         </nav>
 
     </header>
-
 
     <main>
 
@@ -117,6 +115,7 @@
 
                     <!-- CV: put the PDF in the same folder as index.html,
                          then remove these comment marks to show the button.
+
                     <a href="./Ludovina_Magalhaes_CV.pdf"
                        class="btn"
                        target="_blank"
@@ -125,6 +124,7 @@
                         Download CV
 
                     </a>
+
                     -->
 
                 </div>
@@ -132,7 +132,6 @@
             </div>
 
         </section>
-
 
         <!-- ==========================================
              ABOUT ME
@@ -144,18 +143,38 @@
 
             <div class="about-content">
 
-                <p>I hold a degree in Management Informatics and specialize in Analytics Engineering.</p>
+                <p>
+                    I hold a degree in Management Informatics and
+                    specialize in Analytics Engineering.
+                </p>
 
-                <p>Before moving into data, I spent over 15 years in business operations, administration and payroll in Portugal and Spain, where I was already using SQL, Excel and Power BI to fix process problems. That experience taught me that data is only useful when someone trusts it enough to make a decision with it.</p>
+                <p>
+                    Before moving into data, I spent over 15 years
+                    in business operations, administration and payroll
+                    in Portugal and Spain, where I was already using
+                    SQL, Excel and Power BI to fix process problems.
+                    That experience taught me that data is only useful
+                    when someone trusts it enough to make a decision
+                    with it.
+                </p>
 
-                <p>So that's what I build: end-to-end analytics solutions, from ingestion and transformation to dimensional modeling, data quality testing and business intelligence, that turn raw data into reliable, documented datasets.</p>
+                <p>
+                    So that's what I build: end-to-end analytics
+                    solutions, from ingestion and transformation to
+                    dimensional modeling, data quality testing and
+                    business intelligence, that turn raw data into
+                    reliable, documented datasets.
+                </p>
 
-                <p>I'm especially interested in cloud data platforms, automated pipelines, analytical modeling and sustainable data architectures.</p>
+                <p>
+                    I'm especially interested in cloud data platforms,
+                    automated pipelines, analytical modeling and
+                    sustainable data architectures.
+                </p>
 
             </div>
 
         </section>
-
 
         <!-- ==========================================
              TECHNICAL SKILLS
@@ -170,7 +189,6 @@
             </p>
 
             <div class="skills-grid">
-
 
                 <!-- PROGRAMMING & DEVELOPMENT -->
 
@@ -191,7 +209,6 @@
 
                 </article>
 
-
                 <!-- DATA ENGINEERING -->
 
                 <article class="skill-card">
@@ -211,7 +228,6 @@
 
                 </article>
 
-
                 <!-- ANALYTICS ENGINEERING -->
 
                 <article class="skill-card">
@@ -230,7 +246,6 @@
 
                 </article>
 
-
                 <!-- CLOUD & DATA WAREHOUSES -->
 
                 <article class="skill-card">
@@ -246,7 +261,6 @@
                     </div>
 
                 </article>
-
 
                 <!-- DATA ANALYTICS & BI -->
 
@@ -273,7 +287,6 @@
 
         </section>
 
-
         <!-- ==========================================
              FEATURED PROJECTS
         =========================================== -->
@@ -288,9 +301,8 @@
 
             <div class="projects-grid">
 
-
                 <!-- ==================================
-                     ECOGERES ANALYTICS
+                     ECOGERÊS ANALYTICS
                 =================================== -->
 
                 <article class="project-card">
@@ -314,7 +326,7 @@
                             </span>
 
                             <span class="project-status">
-                                dbt layers done · Power BI in progress
+                                dbt &amp; EDA complete · Power BI next
                             </span>
 
                         </div>
@@ -328,20 +340,34 @@
                         </p>
 
                         <p>
-                            Synthetic data generated from scratch in
-                            Python, with its own business rules (15%
-                            commission, 25 sustainable practices),
-                            loaded into BigQuery and modeled in layers
-                            with dbt Core (staging, core, marts), with
-                            tests at every step.
+                            Fully synthetic data generated in Python,
+                            with documented business rules (15% platform
+                            commission and 25 sustainability practices).
+                            Data is loaded into BigQuery and transformed
+                            with dbt Core across staging, intermediate,
+                            core and marts. The full dbt build passed
+                            all 180 nodes (21 models, 158 tests and 1 seed).
                         </p>
 
                         <p>
                             The core is a star schema with 5 dimensions,
-                            1 bridge table and 2 fact tables, with no
-                            personal data. Marts are organized by grain
-                            (offers, practices, customers) and the KPIs
-                            are being built in DAX in Power BI.
+                            1 bridge table and 2 fact tables.
+                            An intermediate model reconstructs the missing
+                            review-to-booking relationship: 2,400 reviews
+                            match 2,400 distinct bookings with zero
+                            collisions. Three marts (offers, practices
+                            and customers) prevent join fan-out and
+                            reconcile key totals with the core.
+                        </p>
+
+                        <p>
+                            Exploratory data analysis in Python and pandas
+                            cross-validated 12 KPIs against SQL reference
+                            values, all within the 0.1% tolerance.
+                            The analyses identify seasonal patterns,
+                            differences in booking value and limitations
+                            of the synthetic data.
+                            Power BI and DAX are the next step.
                         </p>
 
                         <div class="project-metrics">
@@ -355,15 +381,15 @@
 
                             <div class="metric">
 
-                                <strong>9</strong>
-                                <span>Source tables</span>
+                                <strong>21</strong>
+                                <span>dbt models</span>
 
                             </div>
 
                             <div class="metric">
 
-                                <strong>69</strong>
-                                <span>Staging tests</span>
+                                <strong>158</strong>
+                                <span>dbt tests</span>
 
                             </div>
 
@@ -373,9 +399,27 @@
 
                         <div class="architecture">
 
-                            Python → BigQuery → dbt Core → Power BI
+                            Python → BigQuery (raw) → dbt Core
+                            (staging → intermediate → core → marts)
+                            → Power BI
 
                         </div>
+
+                        <h4>dbt Lineage</h4>
+
+                        <a href="https://raw.githubusercontent.com/ludovina-magalhaes/EcoGeres_Analytics/main/docs/img/lineage.svg"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <img
+                                src="https://raw.githubusercontent.com/ludovina-magalhaes/EcoGeres_Analytics/main/docs/img/lineage.svg"
+                                alt="dbt lineage diagram showing 9 sources, 21 models, 1 seed and dependencies across the four transformation layers"
+                                loading="lazy"
+                                width="1019">
+
+                            View full-size lineage diagram ↗
+
+                        </a>
 
                         <h4>Technologies</h4>
 
@@ -386,7 +430,9 @@
                             <span>dbt Core</span>
                             <span>SQL</span>
                             <span>uv</span>
+                            <span>Pandas</span>
                             <span>Power BI</span>
+                            <span>DAX</span>
 
                         </div>
 
@@ -402,7 +448,6 @@
                     </div>
 
                 </article>
-
 
                 <!-- ==================================
                      E-COMMERCE ANALYTICS PLATFORM
@@ -513,17 +558,20 @@
 
             <p class="more-projects">
 
-                More projects, including a BigMart sales pipeline and an
-                Airflow API pipeline, on
+                More projects, including a BigMart sales pipeline
+                and an Airflow API pipeline, on
 
                 <a href="https://github.com/ludovina-magalhaes?tab=repositories"
                    target="_blank"
-                   rel="noopener noreferrer">GitHub ↗</a>
+                   rel="noopener noreferrer">
+
+                    GitHub ↗
+
+                </a>
 
             </p>
 
         </section>
-
 
         <!-- ==========================================
              EXPERIENCE
@@ -535,83 +583,155 @@
 
             <div class="timeline">
 
-
                 <article class="timeline-item">
 
-                    <p class="timeline-date">Jan 2026 – Present</p>
+                    <p class="timeline-date">
+                        Jan 2026 – Present
+                    </p>
 
                     <h3>Analytics Engineer – Portfolio Projects</h3>
 
-                    <p class="timeline-company">Independent · Remote</p>
+                    <p class="timeline-company">
+                        Independent · Remote
+                    </p>
 
                     <ul>
-                        <li>Building end-to-end data projects with the modern data stack: Python ingestion, Snowflake and BigQuery, dbt models with tests and documentation, and Airflow orchestration.</li>
+
+                        <li>
+                            Building end-to-end data projects with
+                            the modern data stack: Python ingestion,
+                            Snowflake and BigQuery, dbt models with
+                            tests and documentation, and Airflow
+                            orchestration.
+                        </li>
+
                     </ul>
 
                 </article>
 
-
                 <article class="timeline-item">
 
-                    <p class="timeline-date">Sep 2016 – Present</p>
+                    <p class="timeline-date">
+                        Sep 2016 – Present
+                    </p>
 
                     <h3>Data Analyst</h3>
 
-                    <p class="timeline-company">Altura Dinamica · Portugal · Part-time</p>
+                    <p class="timeline-company">
+                        Altura Dinamica · Portugal · Part-time
+                    </p>
 
                     <ul>
-                        <li>Analyze operational data with PostgreSQL to control costs, including fuel consumption tracking and pattern detection per vehicle.</li>
-                        <li>Moved inventory tracking from Excel sheets into a SQL database, cutting urgent purchases by 20%.</li>
-                        <li>Streamlined financial reporting with Excel and Power BI, reducing reporting time by 30%.</li>
-                        <li>Built purchasing and expense controls that reduced costs by 25%.</li>
+
+                        <li>
+                            Analyze operational data with PostgreSQL
+                            to control costs, including fuel consumption
+                            tracking and pattern detection per vehicle.
+                        </li>
+
+                        <li>
+                            Moved inventory tracking from Excel sheets
+                            into a SQL database, cutting urgent
+                            purchases by 20%.
+                        </li>
+
+                        <li>
+                            Streamlined financial reporting with
+                            Excel and Power BI, reducing reporting
+                            time by 30%.
+                        </li>
+
+                        <li>
+                            Built purchasing and expense controls
+                            that reduced costs by 25%.
+                        </li>
+
                     </ul>
 
                 </article>
 
-
                 <article class="timeline-item">
 
-                    <p class="timeline-date">2022 – 2024</p>
+                    <p class="timeline-date">
+                        2022 – 2024
+                    </p>
 
                     <h3>Digital Literacy Trainer</h3>
 
-                    <p class="timeline-company">ADERE Peneda-Gerês · Portugal</p>
+                    <p class="timeline-company">
+                        ADERE Peneda-Gerês · Portugal
+                    </p>
 
                     <ul>
-                        <li>Designed and taught digital skills courses adapted to different learning levels and paces.</li>
+
+                        <li>
+                            Designed and taught digital skills courses
+                            adapted to different learning levels and paces.
+                        </li>
+
                     </ul>
 
                 </article>
 
-
                 <article class="timeline-item">
 
-                    <p class="timeline-date">2012 – 2015</p>
+                    <p class="timeline-date">
+                        2012 – 2015
+                    </p>
 
                     <h3>Business Administrator (Portuguese/Spanish)</h3>
 
-                    <p class="timeline-company">Atlanta Restauración Temática · Leganés, Spain</p>
+                    <p class="timeline-company">
+                        Atlanta Restauración Temática · Leganés, Spain
+                    </p>
 
                     <ul>
-                        <li>Managed orders and shipping documentation, improving on-time delivery by 15% and reducing errors by 10%.</li>
-                        <li>Handled customer requests through a CRM with over 90% satisfaction.</li>
+
+                        <li>
+                            Managed orders and shipping documentation,
+                            improving on-time delivery by 15%
+                            and reducing errors by 10%.
+                        </li>
+
+                        <li>
+                            Handled customer requests through a CRM
+                            with over 90% satisfaction.
+                        </li>
+
                     </ul>
 
                 </article>
 
-
                 <article class="timeline-item">
 
-                    <p class="timeline-date">2008 – 2012</p>
+                    <p class="timeline-date">
+                        2008 – 2012
+                    </p>
 
                     <h3>Payroll Support Analyst – BP Spain & Portugal</h3>
 
-                    <p class="timeline-company">Indra · Madrid, Spain</p>
+                    <p class="timeline-company">
+                        Indra · Madrid, Spain
+                    </p>
 
                     <ul>
-                        <li>Resolved 200+ payroll incidents per month for BP Spain using Meta4 PeopleNet.</li>
-                        <li>Took part in rolling out the HR system in Portugal, adapting processes to local legal requirements.</li>
-                        <li>Helped optimize the Meta4 system, reducing payroll processing time by 15%.</li>
+
+                        <li>
+                            Resolved 200+ payroll incidents per
+                            month for BP Spain using Meta4 PeopleNet.
+                        </li>
+
+                        <li>
+                            Took part in rolling out the HR system
+                            in Portugal, adapting processes to
+                            local legal requirements.
+                        </li>
+
+                        <li>
+                            Helped optimize the Meta4 system,
+                            reducing payroll processing time by 15%.
+                        </li>
+
                     </ul>
 
                 </article>
@@ -619,7 +739,6 @@
             </div>
 
         </section>
-
 
         <!-- ==========================================
              EDUCATION
@@ -650,13 +769,13 @@
                 </p>
 
                 <p class="education-languages">
-                    Portuguese (native) · Spanish (fluent) · English (intermediate)
+                    Portuguese (native) · Spanish (fluent) ·
+                    English (intermediate)
                 </p>
 
             </article>
 
         </section>
-
 
         <!-- ==========================================
              CONTACT
@@ -700,7 +819,6 @@
         </section>
 
     </main>
-
 
     <!-- ==========================================
          FOOTER
