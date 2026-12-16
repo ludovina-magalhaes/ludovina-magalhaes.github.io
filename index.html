@@ -18,6 +18,8 @@
 
     <link rel="stylesheet" href="./style.css">
 
+    <!-- Center project cards -->
+
     <style>
         #projects .projects-grid {
             display: flex !important;
@@ -340,44 +342,43 @@
                         </p>
 
                         <p>
-                            Fully synthetic data generated in Python,
-                            with documented business rules (15% platform
-                            commission and 25 sustainability practices).
-                            Data is loaded into BigQuery and transformed
-                            with dbt Core across staging, intermediate,
-                            core and marts. The full dbt build passed
-                            all 180 nodes (21 models, 158 tests and 1 seed).
+                            Synthetic data generated from scratch
+                            with Python and Faker, loaded into BigQuery
+                            and transformed with dbt Core across four
+                            layers: staging, intermediate, core and marts.
+                            The project includes 21 dbt models, 158 data
+                            quality tests and a successful full dbt build
+                            with 180 out of 180 nodes.
                         </p>
 
                         <p>
-                            The core is a star schema with 5 dimensions,
-                            1 bridge table and 2 fact tables.
-                            An intermediate model reconstructs the missing
-                            review-to-booking relationship: 2,400 reviews
-                            match 2,400 distinct bookings with zero
-                            collisions. Three marts (offers, practices
-                            and customers) prevent join fan-out and
-                            reconcile key totals with the core.
+                            The dimensional model includes 5 dimensions,
+                            2 fact tables and 1 bridge table.
+                            The intermediate layer reconstructs the
+                            relationship between reviews and bookings,
+                            with zero collisions. Three analytical marts
+                            support business KPIs and ensure consistent
+                            results across different levels of granularity.
                         </p>
 
                         <p>
-                            Exploratory data analysis in Python and pandas
-                            cross-validated 12 KPIs against SQL reference
-                            values, all within the 0.1% tolerance.
-                            The analyses identify seasonal patterns,
-                            differences in booking value and limitations
-                            of the synthetic data.
-                            Power BI and DAX are the next step.
+                            Exploratory Data Analysis (EDA) in Python
+                            and Pandas validates 12 business KPIs against
+                            SQL reference values. The analysis identifies
+                            seasonality, customer recurrence, booking
+                            value distributions and potential analytical
+                            biases related to sustainability practices
+                            and operator distribution.
+                        </p>
+
+                        <p>
+                            All data is synthetic. The analysis also
+                            documents the limitations of the simulation.
+                            The next phase is the development of an
+                            interactive Power BI dashboard with DAX measures.
                         </p>
 
                         <div class="project-metrics">
-
-                            <div class="metric">
-
-                                <strong>16,785</strong>
-                                <span>Records</span>
-
-                            </div>
 
                             <div class="metric">
 
@@ -389,7 +390,14 @@
                             <div class="metric">
 
                                 <strong>158</strong>
-                                <span>dbt tests</span>
+                                <span>Data tests</span>
+
+                            </div>
+
+                            <div class="metric">
+
+                                <strong>12</strong>
+                                <span>Validated KPIs</span>
 
                             </div>
 
@@ -397,38 +405,26 @@
 
                         <h4>Architecture</h4>
 
-                         <div class="architecture">
+                        <div class="architecture">
 
-                             Python → BigQuery → dbt Core → EDA (Python/Pandas) → Power BI
+                            Python → BigQuery → dbt Core →
+                            EDA (Python/Pandas) → Power BI
 
-                         </div>
-
-                        <h4>dbt Lineage</h4>
-
-                        <a href="https://raw.githubusercontent.com/ludovina-magalhaes/EcoGeres_Analytics/main/docs/img/lineage.svg"
-                           target="_blank"
-                           rel="noopener noreferrer">
-
-                            <img
-                                src="https://raw.githubusercontent.com/ludovina-magalhaes/EcoGeres_Analytics/main/docs/img/lineage.svg"
-                                alt="dbt lineage diagram showing 9 sources, 21 models, 1 seed and dependencies across the four transformation layers"
-                                loading="lazy"
-                                width="1019">
-
-                            View full-size lineage diagram ↗
-
-                        </a>
+                        </div>
 
                         <h4>Technologies</h4>
 
                         <div class="tech-stack">
 
                             <span>Python</span>
+                            <span>Faker</span>
                             <span>BigQuery</span>
                             <span>dbt Core</span>
                             <span>SQL</span>
                             <span>uv</span>
                             <span>Pandas</span>
+                            <span>NumPy</span>
+                            <span>EDA</span>
                             <span>Power BI</span>
                             <span>DAX</span>
 
