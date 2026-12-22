@@ -946,3 +946,26 @@ section h2 {
     }
 
 }
+/* Espaçamento entre as secções */
+
+#analytics-engineering {
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+/* Espaçamento entre o título e os cartões */
+
+#analytics-engineering h2,
+#analytics-engineering h3 {
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+/* Adaptação para telemóveis */
+
+@media (max-width: 768px) {
+    #analytics-engineering {
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+}
