@@ -969,3 +969,12 @@ section h2 {
         padding-bottom: 45px;
     }
 }
+.project-group {
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.project-group-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
