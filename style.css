@@ -93,14 +93,14 @@ section h2 {
 .hero-content {
     display: grid;
     grid-template-columns: 220px minmax(0, 1fr);
-
     gap: 45px;
     align-items: center;
 
-    width: 100%;
-    max-width: 1000px;
+    width: fit-content;
+    max-width: 100%;
     margin: 0 auto;
 }
+
 
 /* LEFT COLUMN */
 
