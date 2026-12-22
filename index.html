@@ -1,255 +1,1771 @@
 
-<style>
 
-/* MENU SUPERIOR */
+<!DOCTYPE html>
+<html lang="en">
 
-.portfolio-brand {
-    display: none;
-}
+<head>
 
-.portfolio-header-inner {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    padding: 18px 5%;
-}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-.portfolio-main-nav {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px 28px;
-}
+    <meta name="description"
+          content="Ludovina Magalhães - Analytics Engineer Portfolio">
 
-/* HOME */
+    <meta name="author" content="Ludovina Magalhães">
 
-#home.hero {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 0;
-    padding: 48px 5%;
-    text-align: center;
-    background: radial-gradient(
-        ellipse at center,
-        #172b45,
-        #0b1120 75%
-    );
-}
+    <title>Ludovina Magalhães | Analytics Engineer</title>
 
-#home .hero-content {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
-    gap: 42px;
-    align-items: center;
-    width: 100%;
-    max-width: 1080px;
-    margin: 0 auto;
-}
+    <style>
 
-#home .hero-profile,
-#home .hero-details {
-    min-width: 0;
-    width: 100%;
-    text-align: center;
-}
+        /* GLOBAL VARIABLES */
 
-#home .profile-photo {
-    display: block;
-    width: 180px;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 4px solid #38bdf8;
-    margin: 0 auto 18px;
-}
+        :root {
+            --background: #0b1120;
+            --surface: #151f30;
+            --surface-light: #1e293b;
+            --border: #253449;
+            --primary: #38bdf8;
+            --primary-hover: #0ea5e9;
+            --text: #f8fafc;
+            --secondary: #94a3b8;
+            --paragraph: #cbd5e1;
+            --warning: #fbbf24;
+        }
 
-#home .hero-profile h1 {
-    font-size: clamp(1.7rem, 3vw, 2.45rem);
-    line-height: 1.2;
-    margin: 0;
-    text-align: center;
-}
+        /* RESET */
 
-#home .hero-role {
-    color: #38bdf8;
-    font-size: clamp(1.55rem, 2.8vw, 2.1rem);
-    text-align: center;
-    margin: 0 auto 14px;
-}
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-/* ELIMINAR WELCOME */
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 20px;
+        }
 
-#home .profile-intro {
-    display: none;
-}
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.7;
+        }
 
-#home .hero-stack {
-    text-align: center;
-    color: #cbd5e1;
-    font-size: 1rem;
-    margin: 0 0 22px;
-}
+        a {
+            text-decoration: none;
+            color: var(--primary);
+        }
 
-/* BOTÕES E LINKS */
+        a:focus-visible {
+            outline: 2px solid var(--primary);
+            outline-offset: 5px;
+        }
 
-#home .hero-buttons {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 12px;
-    margin: 0 0 20px;
-}
+        img {
+            max-width: 100%;
+        }
 
-#home .profile-links {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 16px;
-    margin: 0;
-}
+        section {
+            padding: 80px 5%;
+        }
 
-#home .profile-links a {
-    color: #38bdf8;
-}
+        section h2 {
+            text-align: center;
+            font-size: clamp(1.7rem, 3vw, 2.3rem);
+            font-weight: 700;
+            margin-bottom: 30px;
+        }
 
-/* CATEGORIAS NA PÁGINA INICIAL */
+        .section-description {
+            text-align: center;
+            color: var(--secondary);
+            font-size: 1rem;
+            margin-bottom: 40px;
+        }
 
-#home .profile-project-nav {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    border-top: 1px solid #253449;
-    margin: 0 auto;
-    padding-top: 18px;
-    gap: 7px;
-    text-align: center;
-}
+        /* HOME */
 
-#home .profile-project-nav a {
-    color: #60a5fa;
-    font-size: 0.95rem;
-    line-height: 1.6;
-    padding: 2px 6px;
-}
+        #home {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 48px 5%;
 
-/* FEATURED PROJECTS */
+            background: radial-gradient(
+                ellipse at center,
+                #172b45,
+                #0b1120 75%
+            );
+        }
 
-#projects.projects-section {
-    padding: 64px 5%;
-}
+        .hero-content {
+            display: grid;
+            grid-template-columns:
+                minmax(0, 1fr)
+                minmax(0, 1.3fr);
 
-#projects > h2 {
-    text-align: center;
-    margin: 0 0 36px;
-}
+            gap: 42px;
+            align-items: center;
+            width: 100%;
+            max-width: 1080px;
+            margin: 0 auto;
+        }
 
-/* CENTRALIZAR CATEGORIAS */
+        .hero-profile,
+        .hero-details {
+            min-width: 0;
+            width: 100%;
+            text-align: center;
+        }
 
-#projects .project-group {
-    width: 100%;
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 0;
-    scroll-margin-top: 12px;
-}
+        .profile-photo {
+            display: block;
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 50%;
+            border: 4px solid var(--primary);
+            margin: 0 auto 18px;
 
-#projects .project-group + .project-group {
-    margin-top: 64px;
-}
+            box-shadow:
+                0 0 30px rgba(56, 189, 248, 0.12);
+        }
 
-#projects .project-group-heading {
-    width: 100%;
-    text-align: center;
-    font-size: clamp(1.3rem, 2.4vw, 1.85rem);
-    line-height: 1.35;
-    margin: 0 auto 25px;
-}
+        .hero-profile h1 {
+            font-size: clamp(1.7rem, 3vw, 2.45rem);
+            line-height: 1.2;
+            font-weight: 700;
+            text-align: center;
+            margin: 0;
+        }
 
-/* CENTRALIZAR CARTÕES */
+        .hero-role {
+            color: var(--primary);
+            font-size: clamp(1.55rem, 2.8vw, 2.1rem);
+            font-weight: 700;
+            line-height: 1.3;
+            text-align: center;
+            margin: 0 0 14px;
+        }
 
-#projects .projects-grid {
-    display: flex !important;
-    flex-wrap: wrap;
-    align-items: stretch;
-    justify-content: center !important;
-    width: 100%;
-    max-width: 100%;
-    margin: 0 auto;
-    gap: 28px;
-}
+        .hero-stack {
+            color: var(--paragraph);
+            font-size: 1rem;
+            text-align: center;
+            margin: 0 0 22px;
+        }
 
-#projects .project-card {
-    flex: 0 1 460px;
-    width: 100%;
-    max-width: 460px;
-    min-width: 0;
-}
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            margin: 0 0 20px;
+        }
 
-#projects .project-content {
-    text-align: left;
-}
+        .profile-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 16px;
+        }
 
-/* RESPONSIVE */
+        .profile-links a {
+            color: var(--primary);
+            font-size: 0.95rem;
+        }
 
-@media (max-width: 900px) {
+        .profile-links a:hover {
+            color: var(--primary-hover);
+        }
 
-    .portfolio-header-inner {
-        padding: 12px 5%;
-    }
+        /* PROJECT CATEGORY NAVIGATION */
 
-    .portfolio-main-nav {
-        gap: 8px 18px;
-    }
+        .profile-project-nav {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
 
-    #home.hero {
-        padding: 36px 5%;
-    }
+            width: 100%;
+            text-align: center;
 
-    #home .hero-content {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 24px;
-        max-width: 640px;
-    }
+            border-top: 1px solid var(--border);
 
-    #home .profile-photo {
-        width: 150px;
-        height: 150px;
-    }
+            margin: 0 auto;
+            padding-top: 18px;
+            gap: 10px;
+        }
 
-}
+        .profile-project-nav a {
+            display: block;
+            color: #60a5fa;
+            font-size: 0.95rem;
+            font-weight: 500;
+            line-height: 1.6;
+            text-align: center;
+            max-width: 100%;
+            padding: 3px 8px;
+        }
 
-@media (max-width: 480px) {
+        .profile-project-nav a:hover {
+            color: var(--primary);
+            text-decoration: underline;
+        }
 
-    .portfolio-main-nav a {
-        font-size: 0.85rem;
-    }
+        /* BUTTONS */
 
-    #home .hero-buttons {
-        gap: 10px;
-    }
+        .btn {
+            display: inline-block;
+            border: 1px solid var(--primary);
+            color: var(--primary);
 
-    #home .profile-links {
-        width: 100%;
-    }
+            padding: 12px 25px;
+            border-radius: 7px;
 
-    #projects.projects-section {
-        padding: 42px 5%;
-    }
+            font-size: 0.95rem;
+            font-weight: 600;
 
-    #projects .project-group + .project-group {
-        margin-top: 40px;
-    }
+            transition:
+                background 0.3s ease,
+                color 0.3s ease,
+                transform 0.3s ease;
+        }
 
-    #projects .project-card {
-        flex-basis: 100%;
-    }
+        .btn:hover {
+            background: var(--primary);
+            color: var(--background);
+            transform: translateY(-2px);
+        }
 
-}
+        .btn-primary {
+            background: var(--primary);
+            color: var(--background);
+        }
 
-</style>
+        .btn-primary:hover {
+            background: var(--primary-hover);
+            border-color: var(--primary-hover);
+        }
+
+        /* ABOUT ME */
+
+        .about-section {
+            background: var(--surface);
+        }
+
+        .about-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .about-content p {
+            color: var(--paragraph);
+            text-align: center;
+            font-size: 1.02rem;
+            margin: 18px auto;
+        }
+
+        /* TECHNICAL SKILLS */
+
+        .skills-section {
+            background: var(--background);
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+            gap: 24px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .skill-card {
+            grid-column: span 2;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+
+            transition:
+                transform 0.3s ease,
+                border-color 0.3s ease;
+        }
+
+        .skill-card:nth-last-child(-n+2) {
+            grid-column: span 3;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--primary);
+        }
+
+        .skill-card h3 {
+            color: var(--primary);
+            font-size: 1.1rem;
+            margin-bottom: 18px;
+        }
+
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 15px 0 22px;
+        }
+
+        .tech-stack span {
+            background: var(--border);
+            color: var(--text);
+            padding: 6px 12px;
+            border-radius: 5px;
+            font-size: 0.8rem;
+        }
+
+        /* FEATURED PROJECTS */
+
+        .projects-section {
+            background: #0e1626;
+            padding: 64px 5%;
+        }
+
+        .projects-section > h2 {
+            text-align: center;
+            margin: 0 0 36px;
+        }
+
+        .project-group {
+            width: 100%;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0;
+            scroll-margin-top: 12px;
+        }
+
+        .project-group + .project-group {
+            margin-top: 64px;
+        }
+
+        .project-group-heading {
+            width: 100%;
+            text-align: center;
+            font-size: clamp(1.3rem, 2.4vw, 1.85rem);
+            line-height: 1.35;
+            margin: 0 auto 25px;
+        }
+
+        .projects-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+
+            width: 100%;
+            max-width: 1100px;
+
+            gap: 28px;
+            margin: 0 auto;
+        }
+
+        .project-card {
+            display: flex;
+            flex-direction: column;
+
+            flex: 0 1 460px;
+            max-width: 460px;
+            width: 100%;
+            min-width: 0;
+
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            overflow: hidden;
+
+            transition:
+                transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+
+            box-shadow:
+                0 12px 30px rgba(0, 0, 0, 0.25);
+        }
+
+        /* PROJECT IMAGES */
+
+        .project-image-wrapper {
+            position: relative;
+            width: 100%;
+            height: 220px;
+            flex-shrink: 0;
+            overflow: hidden;
+            background: var(--surface-light);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .project-image {
+            display: block;
+            width: 100%;
+            height: 100%;
+            max-width: none;
+
+            object-fit: cover;
+            object-position: center;
+
+            margin: 0;
+            padding: 0;
+            border: none;
+
+            transition: transform 0.4s ease;
+        }
+
+        .project-card:hover .project-image {
+            transform: scale(1.04);
+        }
+
+        /* PROJECT CONTENT */
+
+        .project-content {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            padding: 25px;
+            text-align: left;
+        }
+
+        .project-labels {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+            min-height: 32px;
+            margin-bottom: 8px;
+        }
+
+        .project-category {
+            color: var(--primary);
+            font-size: 0.72rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+        }
+
+        .project-status {
+            background: #422006;
+            color: var(--warning);
+            border-radius: 5px;
+            padding: 4px 9px;
+            font-size: 0.7rem;
+            white-space: nowrap;
+        }
+
+        .project-card h3 {
+            font-size: 1.35rem;
+            line-height: 1.4;
+            color: var(--text);
+            margin: 12px 0 18px;
+            overflow-wrap: break-word;
+        }
+
+        .project-card h4 {
+            color: var(--primary);
+            font-size: 0.95rem;
+            margin: 18px 0 10px;
+        }
+
+        .project-card p {
+            color: var(--paragraph);
+            font-size: 0.95rem;
+            line-height: 1.7;
+            margin-bottom: 12px;
+        }
+
+        .project-topics {
+            padding-left: 1.25rem;
+            margin: 0.75rem 0 1.25rem;
+        }
+
+        .project-topics li {
+            margin-bottom: 0.65rem;
+        }
+
+        /* PROJECT METRICS */
+
+        .project-metrics {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 8px;
+            margin: 18px 0;
+        }
+
+        .metric {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            background: var(--background);
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            padding: 12px 5px;
+            text-align: center;
+        }
+
+        .metric strong {
+            color: var(--primary);
+            font-size: 1.15rem;
+            font-weight: 700;
+        }
+
+        .metric span {
+            color: var(--secondary);
+            font-size: 0.7rem;
+        }
+
+        /* ARCHITECTURE */
+
+        .architecture {
+            background: var(--background);
+            border-left: 3px solid var(--primary);
+            border-radius: 5px;
+
+            padding: 14px;
+            color: var(--paragraph);
+
+            font-family: Consolas, monospace;
+            font-size: 0.85rem;
+            line-height: 1.8;
+            overflow-wrap: anywhere;
+        }
+
+        /* GITHUB LINKS */
+
+        .project-link {
+            display: block;
+            margin-top: auto;
+            padding: 12px 16px;
+            text-align: center;
+            border: 1px solid var(--primary);
+            border-radius: 7px;
+
+            color: var(--primary);
+            font-size: 0.9rem;
+            font-weight: 600;
+
+            transition:
+                background 0.3s ease,
+                color 0.3s ease;
+        }
+
+        .project-link:hover {
+            background: var(--primary);
+            color: var(--background);
+        }
+
+        .more-projects {
+            text-align: center;
+            color: var(--secondary);
+            margin-top: 40px;
+        }
+
+        .more-projects a {
+            font-weight: 600;
+        }
+
+        .more-projects a:hover {
+            color: var(--primary-hover);
+        }
+
+        /* EXPERIENCE */
+
+        .experience-section {
+            background: var(--background);
+        }
+
+        .timeline {
+            max-width: 850px;
+            margin: 0 auto;
+            border-left: 2px solid var(--border);
+        }
+
+        .timeline-item {
+            position: relative;
+            padding: 0 0 40px 30px;
+        }
+
+        .timeline-item:last-child {
+            padding-bottom: 0;
+        }
+
+        .timeline-item::before {
+            content: "";
+            position: absolute;
+            left: -7px;
+            top: 6px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--primary);
+        }
+
+        .timeline-date {
+            color: var(--secondary);
+            font-size: 0.85rem;
+        }
+
+        .timeline-item h3 {
+            color: var(--text);
+            font-size: 1.15rem;
+            line-height: 1.4;
+            margin: 4px 0;
+        }
+
+        .timeline-company {
+            color: var(--primary);
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+
+        .timeline-item ul {
+            padding-left: 18px;
+        }
+
+        .timeline-item li {
+            color: var(--paragraph);
+            font-size: 0.95rem;
+            margin-bottom: 6px;
+        }
+
+        /* EDUCATION */
+
+        .education-section {
+            background: var(--surface);
+        }
+
+        .education-card {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 35px;
+
+            background: var(--background);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+
+            text-align: center;
+        }
+
+        .education-card h3 {
+            color: var(--primary);
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+
+        .education-card p {
+            color: var(--paragraph);
+            margin-bottom: 8px;
+        }
+
+        .education-card .education-date {
+            color: var(--secondary);
+            font-size: 0.9rem;
+        }
+
+        .education-card .education-extra,
+        .education-card .education-languages {
+            margin-top: 18px;
+            padding-top: 18px;
+            border-top: 1px solid var(--border);
+            font-size: 0.95rem;
+        }
+
+        /* CONTACT */
+
+        .contact-section {
+            text-align: center;
+            background: var(--background);
+        }
+
+        .contact-section p {
+            color: var(--secondary);
+            margin-bottom: 15px;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        /* FOOTER */
+
+        .footer {
+            border-top: 1px solid var(--border);
+            background: var(--background);
+            padding: 25px;
+            text-align: center;
+            color: var(--secondary);
+            font-size: 0.85rem;
+        }
+
+        /* LARGE SCREENS */
+
+        @media (min-width: 1600px) {
+
+            .project-image-wrapper {
+                height: 250px;
+            }
+
+        }
+
+        /* TABLETS */
+
+        @media (max-width: 1100px) {
+
+            .skills-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .skill-card,
+            .skill-card:nth-last-child(-n+2) {
+                grid-column: auto;
+            }
+
+            .skill-card:last-child {
+                grid-column: span 2;
+            }
+
+        }
+
+        /* RESPONSIVE HOME */
+
+        @media (max-width: 900px) {
+
+            #home {
+                padding: 36px 5%;
+            }
+
+            .hero-content {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 24px;
+                max-width: 640px;
+            }
+
+            .profile-photo {
+                width: 150px;
+                height: 150px;
+            }
+
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 768px) {
+
+            section {
+                padding: 55px 5%;
+            }
+
+            .skills-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .skill-card,
+            .skill-card:last-child,
+            .skill-card:nth-last-child(-n+2) {
+                grid-column: auto;
+            }
+
+            .skill-card {
+                padding: 22px;
+            }
+
+            .project-image-wrapper {
+                height: 220px;
+            }
+
+            .project-content {
+                padding: 22px;
+            }
+
+            .project-card h3 {
+                font-size: 1.25rem;
+            }
+
+            .education-card {
+                padding: 25px 20px;
+            }
+
+            .timeline-item {
+                padding-left: 22px;
+            }
+
+            .btn {
+                padding: 10px 20px;
+            }
+
+        }
+
+        @media (max-width: 480px) {
+
+            .hero-buttons {
+                gap: 10px;
+            }
+
+            .profile-links {
+                width: 100%;
+            }
+
+            .projects-section {
+                padding: 42px 5%;
+            }
+
+            .project-group {
+                padding: 0;
+            }
+
+            .project-group + .project-group {
+                margin-top: 40px;
+            }
+
+            .project-card {
+                flex-basis: 100%;
+            }
+
+        }
+
+        @media (max-width: 380px) {
+
+            .project-image-wrapper {
+                height: 180px;
+            }
+
+            .project-content {
+                padding: 18px;
+            }
+
+            .metric strong {
+                font-size: 1rem;
+            }
+
+            .metric span {
+                font-size: 0.65rem;
+            }
+
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                transition: none !important;
+                animation: none !important;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <main>
+
+        <!-- HOME -->
+
+        <section id="home">
+
+            <div class="hero-content">
+
+                <div class="hero-profile">
+
+                    <img src="./foto.jpg"
+                         alt="Ludovina Magalhães"
+                         class="profile-photo"
+                         width="180"
+                         height="180">
+
+                    <h1>Ludovina Magalhães</h1>
+
+                </div>
+
+                <div class="hero-details">
+
+                    <h2 class="hero-role">
+                        Analytics Engineer
+                    </h2>
+
+                    <p class="hero-stack">
+                        dbt · SQL · Python · BigQuery ·
+                        Snowflake · Power BI
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#projects" class="btn btn-primary">
+                            View projects
+                        </a>
+
+                        <a href="#contact" class="btn">
+                            Contact me
+                        </a>
+
+                        <nav class="profile-links"
+                             aria-label="Profile links">
+
+                            <a href="https://www.linkedin.com/in/ludovina-magalhaes/"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                LinkedIn
+                            </a>
+
+                            <a href="https://github.com/ludovina-magalhaes"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                GitHub
+                            </a>
+
+                        </nav>
+
+                    </div>
+
+                    <nav class="profile-project-nav"
+                         aria-label="Portfolio categories">
+
+                        <a href="#analytics-engineering">
+                            Analytics Engineering &amp; End-to-End Projects
+                        </a>
+
+                        <a href="#data-analytics">
+                            Data Analytics Projects
+                        </a>
+
+                        <a href="#applied-statistics">
+                            Statistics for Data Analysis
+                        </a>
+
+                    </nav>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT ME -->
+
+        <section id="about" class="about-section">
+
+            <h2>About Me</h2>
+
+            <div class="about-content">
+
+                <p>
+                    I hold a degree in Management Informatics and
+                    specialize in Analytics Engineering.
+                </p>
+
+                <p>
+                    Before moving into data, I spent over 15 years
+                    in business operations, administration and payroll
+                    in Portugal and Spain, where I was already using
+                    SQL, Excel and Power BI to fix process problems.
+                    That experience taught me that data is only useful
+                    when someone trusts it enough to make a decision
+                    with it.
+                </p>
+
+                <p>
+                    So that's what I build: end-to-end analytics
+                    solutions, from ingestion and transformation to
+                    dimensional modeling, data quality testing and
+                    business intelligence, that turn raw data into
+                    reliable, documented datasets.
+                </p>
+
+                <p>
+                    I'm especially interested in cloud data platforms,
+                    automated pipelines, analytical modeling and
+                    sustainable data architectures.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- TECHNICAL SKILLS -->
+
+        <section id="skills" class="skills-section">
+
+            <h2>Technical Skills</h2>
+
+            <p class="section-description">
+                Technologies, tools and methodologies
+            </p>
+
+            <div class="skills-grid">
+
+                <article class="skill-card">
+
+                    <h3>Programming &amp; Development</h3>
+
+                    <div class="tech-stack">
+                        <span>Python</span>
+                        <span>SQL</span>
+                        <span>SQLAlchemy</span>
+                        <span>Faker</span>
+                        <span>Git</span>
+                        <span>uv</span>
+                    </div>
+
+                </article>
+
+                <article class="skill-card">
+
+                    <h3>Data Engineering</h3>
+
+                    <div class="tech-stack">
+                        <span>Apache Airflow</span>
+                        <span>Docker</span>
+                        <span>Astro</span>
+                        <span>GitHub Actions</span>
+                        <span>ETL / ELT</span>
+                        <span>REST APIs</span>
+                    </div>
+
+                </article>
+
+                <article class="skill-card">
+
+                    <h3>Analytics Engineering</h3>
+
+                    <div class="tech-stack">
+                        <span>dbt Core</span>
+                        <span>Dimensional Modeling</span>
+                        <span>Layered Modeling</span>
+                        <span>Data Quality Testing</span>
+                        <span>Data Documentation</span>
+                    </div>
+
+                </article>
+
+                <article class="skill-card">
+
+                    <h3>Cloud &amp; Data Warehouses</h3>
+
+                    <div class="tech-stack">
+                        <span>Snowflake</span>
+                        <span>BigQuery</span>
+                        <span>Google Cloud</span>
+                    </div>
+
+                </article>
+
+                <article class="skill-card">
+
+                    <h3>Data Analytics &amp; Business Intelligence</h3>
+
+                    <div class="tech-stack">
+                        <span>Power BI</span>
+                        <span>DAX</span>
+                        <span>Power Query</span>
+                        <span>Excel</span>
+                        <span>Pandas</span>
+                        <span>NumPy</span>
+                        <span>Exploratory Data Analysis</span>
+                        <span>Statistics</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- FEATURED PROJECTS -->
+
+        <section id="projects" class="projects-section">
+
+            <h2>Featured Projects</h2>
+
+            <!-- ANALYTICS ENGINEERING -->
+
+            <section id="analytics-engineering"
+                     class="project-group"
+                     aria-labelledby="analytics-engineering-title">
+
+                <h3 id="analytics-engineering-title"
+                    class="project-group-heading">
+
+                    Analytics Engineering &amp; End-to-End Projects
+
+                </h3>
+
+                <div class="projects-grid">
+
+                    <!-- ECOGERES ANALYTICS -->
+
+                    <article class="project-card">
+
+                        <div class="project-image-wrapper">
+
+                            <img src="./Peneda-Geres_1024x1024.avif"
+                                 alt="Peneda-Gerês National Park, Portugal"
+                                 class="project-image"
+                                 loading="lazy">
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-labels">
+
+                                <span class="project-category">
+                                    Analytics Engineering
+                                </span>
+
+                                <span class="project-status">
+                                    dbt &amp; EDA complete · Power BI next
+                                </span>
+
+                            </div>
+
+                            <h3>EcoGerês Analytics</h3>
+
+                            <p>
+                                End-to-end analytics platform for a fictional
+                                sustainable tourism marketplace in Peneda-Gerês
+                                National Park, Portugal.
+                            </p>
+
+                            <p>
+                                Synthetic data generated from scratch with
+                                Python and Faker, loaded into BigQuery and
+                                transformed with dbt Core across four layers:
+                                staging, intermediate, core and marts.
+                                The project includes 21 dbt models, 158 data
+                                quality tests and a successful full dbt build
+                                with 180 out of 180 nodes.
+                            </p>
+
+                            <p>
+                                The dimensional model includes 5 dimensions,
+                                2 fact tables and 1 bridge table.
+                                The intermediate layer reconstructs the
+                                relationship between reviews and bookings,
+                                with zero collisions. Three analytical marts
+                                support business KPIs and ensure consistent
+                                results across different levels of granularity.
+                            </p>
+
+                            <p>
+                                Exploratory Data Analysis (EDA) in Python and
+                                Pandas validates 12 business KPIs against SQL
+                                reference values. The analysis identifies
+                                seasonality, customer recurrence, booking
+                                value distributions and potential analytical
+                                biases related to sustainability practices
+                                and operator distribution.
+                            </p>
+
+                            <p>
+                                All data is synthetic. The analysis also
+                                documents the limitations of the simulation.
+                                The next phase is the development of an
+                                interactive Power BI dashboard with DAX measures.
+                            </p>
+
+                            <div class="project-metrics">
+
+                                <div class="metric">
+                                    <strong>21</strong>
+                                    <span>dbt models</span>
+                                </div>
+
+                                <div class="metric">
+                                    <strong>158</strong>
+                                    <span>Data tests</span>
+                                </div>
+
+                                <div class="metric">
+                                    <strong>12</strong>
+                                    <span>Validated KPIs</span>
+                                </div>
+
+                            </div>
+
+                            <h4>Architecture</h4>
+
+                            <div class="architecture">
+                                Python → BigQuery → dbt Core →
+                                EDA (Python/Pandas) → Power BI
+                            </div>
+
+                            <h4>Technologies</h4>
+
+                            <div class="tech-stack">
+                                <span>Python</span>
+                                <span>Faker</span>
+                                <span>BigQuery</span>
+                                <span>dbt Core</span>
+                                <span>SQL</span>
+                                <span>uv</span>
+                                <span>Pandas</span>
+                                <span>NumPy</span>
+                                <span>EDA</span>
+                                <span>Power BI</span>
+                                <span>DAX</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                    <!-- E-COMMERCE -->
+
+                    <article class="project-card">
+
+                        <div class="project-image-wrapper">
+
+                            <img src="./ecommerce.jpg"
+                                 alt="E-commerce and online shopping"
+                                 class="project-image"
+                                 loading="lazy">
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-labels">
+
+                                <span class="project-category">
+                                    Analytics Engineering
+                                </span>
+
+                            </div>
+
+                            <h3>
+                                End-to-End E-Commerce Analytics Platform
+                            </h3>
+
+                            <p>
+                                Automated ELT platform that turns
+                                e-commerce data into reliable business
+                                metrics for marketing, operations and finance.
+                            </p>
+
+                            <p>
+                                Ingestion into Snowflake with SQLAlchemy,
+                                layered dbt models, orchestration with
+                                Airflow and Telegram alerts when a run
+                                fails or finishes.
+                            </p>
+
+                            <div class="project-metrics">
+
+                                <div class="metric">
+                                    <strong>100K+</strong>
+                                    <span>Transactions</span>
+                                </div>
+
+                                <div class="metric">
+                                    <strong>3</strong>
+                                    <span>dbt layers</span>
+                                </div>
+
+                                <div class="metric">
+                                    <strong>Docker</strong>
+                                    <span>Containerized</span>
+                                </div>
+
+                            </div>
+
+                            <h4>Architecture</h4>
+
+                            <div class="architecture">
+                                Python → Snowflake → dbt → Analytics Marts
+                            </div>
+
+                            <h4>Technologies</h4>
+
+                            <div class="tech-stack">
+                                <span>Python</span>
+                                <span>Snowflake</span>
+                                <span>dbt Core</span>
+                                <span>Apache Airflow</span>
+                                <span>Astro</span>
+                                <span>Docker</span>
+                                <span>SQL</span>
+                                <span>Telegram</span>
+                            </div>
+
+                            <a class="project-link"
+                               href="https://github.com/ludovina-magalhaes/End-to-End-E-Commerce-Analytics-Platform"
+                               target="_blank"
+                               rel="noopener noreferrer">
+
+                                View Project on GitHub ↗
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- DATA ANALYTICS PROJECTS -->
+
+            <section id="data-analytics"
+                     class="project-group"
+                     aria-labelledby="data-analytics-title">
+
+                <h3 id="data-analytics-title"
+                    class="project-group-heading">
+
+                    Data Analytics Projects
+
+                </h3>
+
+                <div class="projects-grid">
+
+                    <article class="project-card">
+
+                        <div class="project-image-wrapper">
+
+                            <img src="./da-menu.png"
+                                 alt="Data Analytics"
+                                 class="project-image"
+                                 loading="lazy">
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-labels">
+
+                                <span class="project-category">
+                                    Data Analytics &amp; Business Intelligence
+                                </span>
+
+                            </div>
+
+                            <h3>Data Analysis with Power BI</h3>
+
+                            <p>
+                                Business intelligence project focused on
+                                data analysis and visualization with
+                                Microsoft Power BI.
+                            </p>
+
+                            <h4>Technologies</h4>
+
+                            <div class="tech-stack">
+                                <span>Power BI</span>
+                                <span>Data Analysis</span>
+                                <span>Data Visualization</span>
+                            </div>
+
+                            <a class="project-link"
+                               href="https://github.com/ludovina-magalhaes/Proyecto-Analisis-de-Datos-en-Power-BI1"
+                               target="_blank"
+                               rel="noopener noreferrer">
+
+                                View Project on GitHub ↗
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- STATISTICS FOR DATA ANALYSIS -->
+
+            <section id="applied-statistics"
+                     class="project-group"
+                     aria-labelledby="applied-statistics-title">
+
+                <h3 id="applied-statistics-title"
+                    class="project-group-heading">
+
+                    Statistics for Data Analysis
+
+                </h3>
+
+                <div class="projects-grid">
+
+                    <article class="project-card">
+
+                        <div class="project-image-wrapper">
+
+                            <img src="./rbank.png"
+                                 alt="Bank Marketing Analytics"
+                                 class="project-image"
+                                 loading="lazy">
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-labels">
+
+                                <span class="project-category">
+                                    Applied Statistics
+                                </span>
+
+                                <span class="project-status">
+                                    Theory &amp; Practice
+                                </span>
+
+                            </div>
+
+                            <h3>Bank Marketing Analytics</h3>
+
+                            <p>
+                                A study of statistical concepts and their
+                                practical application to direct marketing
+                                campaign data from a Portuguese banking
+                                institution, with a focus on term deposit
+                                subscriptions.
+                            </p>
+
+                            <h4>Statistical Foundations</h4>
+
+                            <p>
+                                A theoretical guide to descriptive
+                                statistics and probability, supported
+                                by practical examples in Python.
+                            </p>
+
+                            <h4>Practical Implementation</h4>
+
+                            <ul class="project-topics">
+
+                                <li>
+                                    <strong>Descriptive Statistics:</strong>
+                                    analysis of qualitative and quantitative
+                                    variables, distributions and relationships
+                                    between variables.
+                                </li>
+
+                                <li>
+                                    <strong>Probability:</strong>
+                                    application of probability concepts and
+                                    distributions to bank marketing data.
+                                </li>
+
+                                <li>
+                                    <strong>Predictive Analytics:</strong>
+                                    exploratory analysis and logistic
+                                    regression to estimate the probability
+                                    of term deposit subscription.
+                                </li>
+
+                            </ul>
+
+                            <h4>Technologies &amp; Methods</h4>
+
+                            <div class="tech-stack">
+                                <span>Python</span>
+                                <span>Jupyter Notebook</span>
+                                <span>Descriptive Statistics</span>
+                                <span>Probability</span>
+                                <span>EDA</span>
+                                <span>Logistic Regression</span>
+                            </div>
+
+                            <a class="project-link"
+                               href="https://github.com/ludovina-magalhaes/Analise_Previsao_Marketing_Bancario"
+                               target="_blank"
+                               rel="noopener noreferrer">
+
+                                View Project on GitHub ↗
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <p class="more-projects">
+
+                More projects, including a BigMart sales pipeline
+                and an Airflow API pipeline, on
+
+                <a href="https://github.com/ludovina-magalhaes?tab=repositories"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    GitHub ↗
+
+                </a>
+
+            </p>
+
+        </section>
+
+        <!-- EXPERIENCE -->
+
+        <section id="experience" class="experience-section">
+
+            <h2>Experience</h2>
+
+            <div class="timeline">
+
+                <article class="timeline-item">
+
+                    <p class="timeline-date">
+                        Jan 2026 - Present
+                    </p>
+
+                    <h3>Analytics Engineer - Portfolio Projects</h3>
+
+                    <p class="timeline-company">
+                        Independent · Remote
+                    </p>
+
+                    <ul>
+                        <li>
+                            Building end-to-end data projects with
+                            the modern data stack: Python ingestion,
+                            Snowflake and BigQuery, dbt models with
+                            tests and documentation, and Airflow orchestration.
+                        </li>
+                    </ul>
+
+                </article>
+
+                <article class="timeline-item">
+
+                    <p class="timeline-date">
+                        Sep 2016 - Present
+                    </p>
+
+                    <h3>Data Analyst</h3>
+
+                    <p class="timeline-company">
+                        Altura Dinamica · Portugal · Part-time
+                    </p>
+
+                    <ul>
+
+                        <li>
+                            Analyze operational data with PostgreSQL
+                            to control costs, including fuel consumption
+                            tracking and pattern detection per vehicle.
+                        </li>
+
+                        <li>
+                            Moved inventory tracking from Excel sheets
+                            into a SQL database, cutting urgent purchases by 20%.
+                        </li>
+
+                        <li>
+                            Streamlined financial reporting with Excel
+                            and Power BI, reducing reporting time by 30%.
+                        </li>
+
+                        <li>
+                            Built purchasing and expense controls
+                            that reduced costs by 25%.
+                        </li>
+
+                    </ul>
+
+                </article>
+
+                <article class="timeline-item">
+
+                    <p class="timeline-date">2022 - 2024</p>
+
+                    <h3>Digital Literacy Trainer</h3>
+
+                    <p class="timeline-company">
+                        ADERE Peneda-Gerês · Portugal
+                    </p>
+
+                    <ul>
+                        <li>
+                            Designed and taught digital skills courses
+                            adapted to different learning levels and paces.
+                        </li>
+                    </ul>
+
+                </article>
+
+                <article class="timeline-item">
+
+                    <p class="timeline-date">2012 - 2015</p>
+
+                    <h3>Business Administrator (Portuguese/Spanish)</h3>
+
+                    <p class="timeline-company">
+                        Atlanta Restauración Temática · Leganés, Spain
+                    </p>
+
+                    <ul>
+
+                        <li>
+                            Managed orders and shipping documentation,
+                            improving on-time delivery by 15%
+                            and reducing errors by 10%.
+                        </li>
+
+                        <li>
+                            Handled customer requests through a CRM
+                            with over 90% satisfaction.
+                        </li>
+
+                    </ul>
+
+                </article>
+
+                <article class="timeline-item">
+
+                    <p class="timeline-date">2008 - 2012</p>
+
+                    <h3>Payroll Support Analyst - BP Spain &amp; Portugal</h3>
+
+                    <p class="timeline-company">
+                        Indra · Madrid, Spain
+                    </p>
+
+                    <ul>
+
+                        <li>
+                            Resolved 200+ payroll incidents per month
+                            for BP Spain using Meta4 PeopleNet.
+                        </li>
+
+                        <li>
+                            Took part in rolling out the HR system
+                            in Portugal, adapting processes to local
+                            legal requirements.
+                        </li>
+
+                        <li>
+                            Helped optimize the Meta4 system,
+                            reducing payroll processing time by 15%.
+                        </li>
+
+                    </ul>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- EDUCATION -->
+
+        <section id="education" class="education-section">
+
+            <h2>Education</h2>
+
+            <article class="education-card">
+
+                <h3>
+                    Bachelor's Degree in Management Informatics
+                </h3>
+
+                <p>
+                    Polytechnic Institute of Bragança, Portugal
+                </p>
+
+                <p class="education-date">
+                    2003 - 2007
+                </p>
+
+                <p class="education-extra">
+                    Erasmus exchange in Economics and Business
+                    Administration · Dunărea de Jos University of
+                    Galați, Romania (2007 - 2008)
+                </p>
+
+                <p class="education-languages">
+                    Portuguese (native) · Spanish (fluent) ·
+                    English (intermediate)
+                </p>
+
+            </article>
+
+        </section>
+
+        <!-- CONTACT -->
+
+        <section id="contact" class="contact-section">
+
+            <h2>Let's Connect</h2>
+
+            <p>
+                Open to Analytics Engineering and Data Engineering roles.
+            </p>
+
+            <p>
+                Based in Madrid · Spain | Portugal | Remote
+            </p>
+
+            <div class="contact-links">
+
+                <a href="https://www.linkedin.com/in/ludovina-magalhaes/"
+                   class="btn btn-primary"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    LinkedIn
+
+                </a>
+
+                <a href="https://github.com/ludovina-magalhaes"
+                   class="btn"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    GitHub
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <p>
+            © 2026 Ludovina Magalhães | Analytics Engineering
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
