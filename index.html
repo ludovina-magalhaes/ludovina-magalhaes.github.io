@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -17,114 +16,16 @@
 
     <title>Ludovina Magalhães | Data Analyst &amp; Analytics Engineer</title>
 
-    <link rel="stylesheet" href="./style.css?v=2027-1">
+    <link rel="stylesheet" href="./style.css?v=2027-2">
 
     <style>
 
-        /* ==========================================
-           NAVIGATION
-        ========================================== */
-
-        html {
-            scroll-behavior: smooth;
-            scroll-padding-top: 85px;
-        }
-
-        .portfolio-nav {
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            width: 100%;
-            background: var(--background, #ffffff);
-            border-bottom: 1px solid var(--border, #e2e8f0);
-        }
-
         .portfolio-nav-inner {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 12px 24px;
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 18px 24px;
-        }
-
-        .portfolio-logo {
-            font-size: 24px;
-            font-weight: 800;
-            text-decoration: none;
-            color: var(--primary, #2563eb);
+            justify-content: center;
         }
 
         .portfolio-nav-links {
-            display: flex;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 24px;
-        }
-
-        .portfolio-nav-links a {
-            color: var(--paragraph, #475569);
-            font-size: 14px;
-            font-weight: 500;
-            text-decoration: none;
-            transition: color 0.2s ease;
-        }
-
-        .portfolio-nav-links a:hover,
-        .portfolio-nav-links a:focus-visible {
-            color: var(--primary, #2563eb);
-        }
-
-        main section[id] {
-            scroll-margin-top: 0;
-        }
-
-        /* HERO TAGLINE */
-
-        .hero-tagline {
-            color: var(--paragraph, #475569);
-            font-size: 20px;
-            font-weight: 500;
-            line-height: 1.6;
-            margin: 16px 0;
-        }
-
-        /* MOBILE NAVIGATION */
-
-        @media (max-width: 768px) {
-
-            html {
-                scroll-padding-top: 130px;
-            }
-
-            .portfolio-nav-inner {
-                padding: 12px 16px;
-                gap: 10px;
-            }
-
-            .portfolio-nav-links {
-                width: 100%;
-                gap: 10px 16px;
-            }
-
-            .portfolio-nav-links a {
-                font-size: 13px;
-            }
-
-            .hero-tagline {
-                font-size: 17px;
-            }
-
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-
-            html {
-                scroll-behavior: auto;
-            }
-
+            justify-content: center;
         }
 
     </style>
@@ -137,24 +38,24 @@
          NAVIGATION
     =========================================== -->
 
-<nav class="portfolio-nav" aria-label="Main navigation">
+    <nav class="portfolio-nav" aria-label="Main navigation">
 
-    <div class="portfolio-nav-inner">
+        <div class="portfolio-nav-inner">
 
-        <div class="portfolio-nav-links">
+            <div class="portfolio-nav-links">
 
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#skills">Skills</a>
-            <a href="#experience">Experience</a>
-            <a href="#contact">Contact</a>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+
+            </div>
 
         </div>
 
-    </div>
-
-</nav>
+    </nav>
 
     <main>
 
@@ -185,33 +86,40 @@
                     </h2>
 
                     <p class="hero-tagline">
-                        Building trusted data solutions that drive better decisions.
+                        Bridging the gap between raw data
+                        and business intelligence.
                     </p>
 
                     <p class="hero-stack">
-                        SQL · dbt Core · Python · Power BI · Snowflake ·
-                        BigQuery · Airflow
+                        SQL · dbt Core · Python · Power BI ·
+                        Snowflake · BigQuery · PostgreSQL · Airflow
                     </p>
 
                     <div class="hero-buttons">
 
                         <a href="#projects"
                            class="btn btn-primary">
+
                             View projects
+
                         </a>
 
                         <a href="https://www.linkedin.com/in/ludovina-magalhaes/"
                            class="btn"
                            target="_blank"
                            rel="noopener noreferrer">
+
                             LinkedIn
+
                         </a>
 
                         <a href="https://github.com/ludovina-magalhaes"
                            class="btn"
                            target="_blank"
                            rel="noopener noreferrer">
+
                             GitHub
+
                         </a>
 
                     </div>
@@ -363,18 +271,24 @@
                             <div class="project-metrics">
 
                                 <div class="metric">
+
                                     <strong>21</strong>
                                     <span>dbt models</span>
+
                                 </div>
 
                                 <div class="metric">
+
                                     <strong>158</strong>
                                     <span>Data tests</span>
+
                                 </div>
 
                                 <div class="metric">
+
                                     <strong>12</strong>
                                     <span>Validated KPIs</span>
+
                                 </div>
 
                             </div>
@@ -465,18 +379,24 @@
                             <div class="project-metrics">
 
                                 <div class="metric">
+
                                     <strong>ELT</strong>
                                     <span>Automated pipeline</span>
+
                                 </div>
 
                                 <div class="metric">
+
                                     <strong>3</strong>
                                     <span>dbt layers</span>
+
                                 </div>
 
                                 <div class="metric">
+
                                     <strong>Docker</strong>
                                     <span>Containerized</span>
+
                                 </div>
 
                             </div>
@@ -539,6 +459,8 @@
 
                 <div class="projects-grid">
 
+                    <!-- BANK MARKETING ANALYTICS -->
+
                     <article class="project-card">
 
                         <div class="project-image-wrapper">
@@ -588,24 +510,33 @@
                             <ul class="project-topics">
 
                                 <li>
+
                                     <strong>Descriptive Statistics:</strong>
+
                                     analysis of qualitative and
                                     quantitative variables, distributions
                                     and relationships between variables.
+
                                 </li>
 
                                 <li>
+
                                     <strong>Probability:</strong>
+
                                     application of probability concepts
                                     and distributions to bank marketing
                                     data.
+
                                 </li>
 
                                 <li>
+
                                     <strong>Predictive Analytics:</strong>
+
                                     exploratory analysis and logistic
                                     regression to estimate the probability
                                     of term deposit subscription.
+
                                 </li>
 
                             </ul>
@@ -664,6 +595,8 @@
 
             <div class="skills-grid">
 
+                <!-- ANALYTICS ENGINEERING -->
+
                 <article class="skill-card">
 
                     <h3>Analytics Engineering</h3>
@@ -679,6 +612,8 @@
                     </div>
 
                 </article>
+
+                <!-- DATA ENGINEERING -->
 
                 <article class="skill-card">
 
@@ -696,6 +631,8 @@
 
                 </article>
 
+                <!-- DATABASES AND CLOUD -->
+
                 <article class="skill-card">
 
                     <h3>Databases &amp; Cloud Platforms</h3>
@@ -711,6 +648,8 @@
 
                 </article>
 
+                <!-- PROGRAMMING -->
+
                 <article class="skill-card">
 
                     <h3>Programming &amp; Development</h3>
@@ -725,6 +664,8 @@
                     </div>
 
                 </article>
+
+                <!-- DATA ANALYTICS -->
 
                 <article class="skill-card">
 
