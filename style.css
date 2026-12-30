@@ -1115,3 +1115,10 @@ main > section > h2::after {
     }
 
 }
+.portfolio-nav-inner {
+    justify-content: center;
+}
+
+.portfolio-nav-links {
+    justify-content: center;
+}
