@@ -1,26 +1,172 @@
 
+//<!DOCTYPE html>
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
           content="Ludovina Magalhães - Data Analyst and Analytics Engineering Portfolio">
 
-    <meta name="author" content="Ludovina Magalhães">
+    <meta name="author"
+          content="Ludovina Magalhães">
 
     <title>Ludovina Magalhães | Data Analyst &amp; Analytics Engineer</title>
 
     <link rel="stylesheet" href="./style.css?v=2027-1">
+
+    <style>
+
+        /* ==========================================
+           NAVIGATION
+        ========================================== */
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 85px;
+        }
+
+        .portfolio-nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            width: 100%;
+            background: var(--background, #ffffff);
+            border-bottom: 1px solid var(--border, #e2e8f0);
+        }
+
+        .portfolio-nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 18px 24px;
+        }
+
+        .portfolio-logo {
+            font-size: 24px;
+            font-weight: 800;
+            text-decoration: none;
+            color: var(--primary, #2563eb);
+        }
+
+        .portfolio-nav-links {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .portfolio-nav-links a {
+            color: var(--paragraph, #475569);
+            font-size: 14px;
+            font-weight: 500;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .portfolio-nav-links a:hover,
+        .portfolio-nav-links a:focus-visible {
+            color: var(--primary, #2563eb);
+        }
+
+        main section[id] {
+            scroll-margin-top: 0;
+        }
+
+        /* HERO TAGLINE */
+
+        .hero-tagline {
+            color: var(--paragraph, #475569);
+            font-size: 20px;
+            font-weight: 500;
+            line-height: 1.6;
+            margin: 16px 0;
+        }
+
+        /* MOBILE NAVIGATION */
+
+        @media (max-width: 768px) {
+
+            html {
+                scroll-padding-top: 130px;
+            }
+
+            .portfolio-nav-inner {
+                padding: 12px 16px;
+                gap: 10px;
+            }
+
+            .portfolio-nav-links {
+                width: 100%;
+                gap: 10px 16px;
+            }
+
+            .portfolio-nav-links a {
+                font-size: 13px;
+            }
+
+            .hero-tagline {
+                font-size: 17px;
+            }
+
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            html {
+                scroll-behavior: auto;
+            }
+
+        }
+
+    </style>
+
 </head>
 
 <body>
 
+    <!-- ==========================================
+         NAVIGATION
+    =========================================== -->
+
+    <nav class="portfolio-nav" aria-label="Main navigation">
+
+        <div class="portfolio-nav-inner">
+
+            <a href="#home"
+               class="portfolio-logo"
+               aria-label="Home">
+                LM.
+            </a>
+
+            <div class="portfolio-nav-links">
+
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
     <main>
 
-        <!-- HOME -->
+        <!-- ==========================================
+             HERO SECTION
+        =========================================== -->
 
         <section id="home">
 
@@ -44,6 +190,10 @@
                         Data Analyst | Analytics Engineer
                     </h2>
 
+                    <p class="hero-tagline">
+                        Reliable data models. Informed business decisions.
+                    </p>
+
                     <p class="hero-stack">
                         SQL · dbt Core · Python · Power BI · Snowflake ·
                         BigQuery · PostgreSQL · Airflow
@@ -51,7 +201,8 @@
 
                     <div class="hero-buttons">
 
-                        <a href="#projects" class="btn btn-primary">
+                        <a href="#projects"
+                           class="btn btn-primary">
                             View projects
                         </a>
 
@@ -77,7 +228,9 @@
 
         </section>
 
-        <!-- ABOUT ME -->
+        <!-- ==========================================
+             ABOUT ME
+        =========================================== -->
 
         <section id="about" class="about-section">
 
@@ -87,27 +240,31 @@
 
                 <p>
                     I'm a Data Analyst with a degree in Management
-                    Informatics and a specialization in Analytics Engineering
-                    through independent projects.
+                    Informatics and a specialization in Analytics
+                    Engineering through independent projects.
                 </p>
 
                 <p>
-                    My background is in operations, administration, payroll
-                    and cost control in Portugal and Spain. It taught me that
-                    data is only useful when someone trusts it enough to make
-                    a decision with it.
+                    My background is in operations, administration,
+                    payroll and cost control in Portugal and Spain.
+                    It taught me that data is only useful when
+                    someone trusts it enough to make a decision
+                    with it.
                 </p>
 
                 <p>
-                    So that's what I build in my projects: reliable, tested
-                    and documented data models that help people make decisions.
+                    So that's what I build in my projects:
+                    reliable, tested and documented data models
+                    that help people make decisions.
                 </p>
 
             </div>
 
         </section>
 
-        <!-- PROJECTS -->
+        <!-- ==========================================
+             SELECTED PROJECTS
+        =========================================== -->
 
         <section id="projects" class="projects-section">
 
@@ -128,7 +285,9 @@
 
                 <div class="projects-grid">
 
-                    <!-- ECOGERES ANALYTICS -->
+                    <!-- =====================================
+                         ECOGERES ANALYTICS
+                    ====================================== -->
 
                     <article class="project-card">
 
@@ -158,46 +317,53 @@
                             <h3>EcoGerês Analytics</h3>
 
                             <p>
-                                End-to-end analytics platform for a fictional
-                                sustainable tourism marketplace in Peneda-Gerês
+                                End-to-end analytics platform for
+                                a fictional sustainable tourism
+                                marketplace in Peneda-Gerês
                                 National Park, Portugal.
                             </p>
 
                             <p>
-                                Synthetic data generated from scratch with
-                                Python and Faker, loaded into BigQuery and
-                                transformed with dbt Core across four layers:
-                                staging, intermediate, core and marts.
-                                The project includes 21 dbt models, 158 data
-                                quality tests and a successful full dbt build
-                                with 180 out of 180 nodes.
+                                Synthetic data generated from scratch
+                                with Python and Faker, loaded into
+                                BigQuery and transformed with dbt Core
+                                across four layers: staging,
+                                intermediate, core and marts.
+                                The project includes 21 dbt models,
+                                158 data quality tests and a successful
+                                full dbt build with 180 out of 180 nodes.
                             </p>
 
                             <p>
-                                The dimensional model includes 5 dimensions,
-                                2 fact tables and 1 bridge table.
-                                The intermediate layer reconstructs the
-                                relationship between reviews and bookings,
-                                with zero collisions. Three analytical marts
-                                support business KPIs and ensure consistent
-                                results across different levels of granularity.
+                                The dimensional model includes
+                                5 dimensions, 2 fact tables and
+                                1 bridge table. The intermediate layer
+                                reconstructs the relationship between
+                                reviews and bookings, with zero
+                                collisions. Three analytical marts
+                                support business KPIs and ensure
+                                consistent results across different
+                                levels of granularity.
                             </p>
 
                             <p>
-                                Exploratory Data Analysis (EDA) in Python and
-                                Pandas validates 12 business KPIs against SQL
-                                reference values. The analysis identifies
-                                seasonality, customer recurrence, booking
-                                value distributions and potential analytical
-                                biases related to sustainability practices
-                                and operator distribution.
+                                Exploratory Data Analysis (EDA)
+                                in Python and Pandas validates
+                                12 business KPIs against SQL reference
+                                values. The analysis identifies
+                                seasonality, customer recurrence,
+                                booking value distributions and
+                                potential analytical biases related
+                                to sustainability practices and
+                                operator distribution.
                             </p>
 
                             <p>
-                                All data is synthetic. The analysis also
-                                documents the limitations of the simulation.
-                                An interactive Power BI dashboard with DAX
-                                measures is planned as the final reporting layer.
+                                All data is synthetic. The analysis
+                                also documents the limitations of
+                                the simulation. An interactive
+                                Power BI dashboard with DAX measures
+                                is planned as the final reporting layer.
                             </p>
 
                             <div class="project-metrics">
@@ -222,13 +388,16 @@
                             <h4>Architecture</h4>
 
                             <div class="architecture">
+
                                 Python → BigQuery → dbt Core →
                                 EDA (Python/Pandas) → Power BI (planned)
+
                             </div>
 
                             <h4>Technologies</h4>
 
                             <div class="tech-stack">
+
                                 <span>Python</span>
                                 <span>Faker</span>
                                 <span>BigQuery</span>
@@ -240,6 +409,7 @@
                                 <span>EDA</span>
                                 <span>Power BI (planned)</span>
                                 <span>DAX (planned)</span>
+
                             </div>
 
                             <a class="project-link"
@@ -255,7 +425,9 @@
 
                     </article>
 
-                    <!-- E-COMMERCE ANALYTICS PLATFORM -->
+                    <!-- =====================================
+                         E-COMMERCE ANALYTICS
+                    ====================================== -->
 
                     <article class="project-card">
 
@@ -283,16 +455,17 @@
                             </h3>
 
                             <p>
-                                Automated ELT platform that turns synthetic
-                                e-commerce data into reliable business
-                                metrics for marketing, operations and finance.
+                                Automated ELT platform that turns
+                                synthetic e-commerce data into reliable
+                                business metrics for marketing,
+                                operations and finance.
                             </p>
 
                             <p>
                                 Ingestion into Snowflake with SQLAlchemy,
                                 layered dbt models, orchestration with
-                                Airflow and Telegram alerts when a run
-                                fails or finishes.
+                                Airflow and Telegram alerts when a
+                                run fails or finishes.
                             </p>
 
                             <div class="project-metrics">
@@ -317,12 +490,16 @@
                             <h4>Architecture</h4>
 
                             <div class="architecture">
-                                Python → Snowflake → dbt → Analytics Marts
+
+                                Python → Snowflake → dbt →
+                                Analytics Marts
+
                             </div>
 
                             <h4>Technologies</h4>
 
                             <div class="tech-stack">
+
                                 <span>Python</span>
                                 <span>Snowflake</span>
                                 <span>dbt Core</span>
@@ -331,6 +508,7 @@
                                 <span>Docker</span>
                                 <span>SQL</span>
                                 <span>Telegram</span>
+
                             </div>
 
                             <a class="project-link"
@@ -350,7 +528,9 @@
 
             </section>
 
-            <!-- STATISTICS FOR DATA ANALYSIS -->
+            <!-- ==========================================
+                 STATISTICS FOR DATA ANALYSIS
+            =========================================== -->
 
             <section id="applied-statistics"
                      class="project-group"
@@ -364,8 +544,6 @@
                 </h3>
 
                 <div class="projects-grid">
-
-                    <!-- BANK MARKETING ANALYTICS -->
 
                     <article class="project-card">
 
@@ -395,10 +573,11 @@
                             <h3>Bank Marketing Analytics</h3>
 
                             <p>
-                                A study of statistical concepts and their
-                                practical application to direct marketing
-                                campaign data from a Portuguese banking
-                                institution, with a focus on term deposit
+                                A study of statistical concepts and
+                                their practical application to direct
+                                marketing campaign data from a
+                                Portuguese banking institution,
+                                with a focus on term deposit
                                 subscriptions.
                             </p>
 
@@ -416,15 +595,16 @@
 
                                 <li>
                                     <strong>Descriptive Statistics:</strong>
-                                    analysis of qualitative and quantitative
-                                    variables, distributions and relationships
-                                    between variables.
+                                    analysis of qualitative and
+                                    quantitative variables, distributions
+                                    and relationships between variables.
                                 </li>
 
                                 <li>
                                     <strong>Probability:</strong>
-                                    application of probability concepts and
-                                    distributions to bank marketing data.
+                                    application of probability concepts
+                                    and distributions to bank marketing
+                                    data.
                                 </li>
 
                                 <li>
@@ -439,12 +619,14 @@
                             <h4>Technologies &amp; Methods</h4>
 
                             <div class="tech-stack">
+
                                 <span>Python</span>
                                 <span>Jupyter Notebook</span>
                                 <span>Descriptive Statistics</span>
                                 <span>Probability</span>
                                 <span>EDA</span>
                                 <span>Logistic Regression</span>
+
                             </div>
 
                             <a class="project-link"
@@ -470,7 +652,7 @@
                    target="_blank"
                    rel="noopener noreferrer">
 
-                    GitHub ↗
+                    View all projects on GitHub ↗
 
                 </a>
 
@@ -478,7 +660,9 @@
 
         </section>
 
-        <!-- TECHNICAL SKILLS -->
+        <!-- ==========================================
+             TECHNICAL SKILLS
+        =========================================== -->
 
         <section id="skills" class="skills-section">
 
@@ -491,11 +675,13 @@
                     <h3>Analytics Engineering</h3>
 
                     <div class="tech-stack">
+
                         <span>dbt Core</span>
                         <span>Dimensional Modeling</span>
                         <span>Layered Modeling</span>
                         <span>Data Quality Testing</span>
                         <span>Data Documentation</span>
+
                     </div>
 
                 </article>
@@ -505,11 +691,13 @@
                     <h3>Data Engineering</h3>
 
                     <div class="tech-stack">
+
                         <span>Apache Airflow</span>
                         <span>Docker</span>
                         <span>ETL / ELT</span>
                         <span>REST APIs</span>
                         <span>GitHub</span>
+
                     </div>
 
                 </article>
@@ -519,10 +707,12 @@
                     <h3>Databases &amp; Cloud Platforms</h3>
 
                     <div class="tech-stack">
+
                         <span>Snowflake</span>
                         <span>BigQuery</span>
                         <span>PostgreSQL</span>
                         <span>Google Cloud</span>
+
                     </div>
 
                 </article>
@@ -532,10 +722,12 @@
                     <h3>Programming &amp; Development</h3>
 
                     <div class="tech-stack">
+
                         <span>SQL</span>
                         <span>Python</span>
                         <span>Git</span>
                         <span>SQLAlchemy</span>
+
                     </div>
 
                 </article>
@@ -545,6 +737,7 @@
                     <h3>Data Analytics &amp; BI</h3>
 
                     <div class="tech-stack">
+
                         <span>Power BI</span>
                         <span>DAX</span>
                         <span>Power Query</span>
@@ -552,6 +745,7 @@
                         <span>Pandas</span>
                         <span>Exploratory Data Analysis</span>
                         <span>Statistics</span>
+
                     </div>
 
                 </article>
@@ -560,7 +754,9 @@
 
         </section>
 
-        <!-- PROFESSIONAL EXPERIENCE -->
+        <!-- ==========================================
+             PROFESSIONAL EXPERIENCE
+        =========================================== -->
 
         <section id="experience" class="experience-section">
 
@@ -587,10 +783,12 @@
                     <ul>
 
                         <li>
-                            Building end-to-end data projects with
-                            the modern data stack: Python ingestion,
-                            Snowflake and BigQuery, dbt models with
-                            tests and documentation, and Airflow orchestration.
+                            Building end-to-end data projects
+                            with the modern data stack:
+                            Python ingestion, Snowflake and
+                            BigQuery, dbt models with tests
+                            and documentation, and Airflow
+                            orchestration.
                         </li>
 
                     </ul>
@@ -614,19 +812,22 @@
                     <ul>
 
                         <li>
-                            Analyze operational data with PostgreSQL and Excel,
-                            including fuel consumption for a fleet of 45 vehicles,
-                            to identify patterns and control costs.
+                            Analyze operational data with
+                            PostgreSQL and Excel, including
+                            fuel consumption for a fleet of
+                            45 vehicles, to identify patterns
+                            and control costs.
                         </li>
 
                         <li>
-                            Prepare monthly cost and KPI reports for the
-                            accounting department.
+                            Prepare monthly cost and KPI reports
+                            for the accounting department.
                         </li>
 
                         <li>
-                            Used fuel consumption and operational cost analysis
-                            to support vehicle replacement recommendations.
+                            Used fuel consumption and operational
+                            cost analysis to support vehicle
+                            replacement recommendations.
                         </li>
 
                     </ul>
@@ -641,7 +842,9 @@
                         Mar 2022 - Sep 2024
                     </p>
 
-                    <h3>Excel and Digital Literacy Trainer</h3>
+                    <h3>
+                        Excel and Digital Literacy Trainer
+                    </h3>
 
                     <p class="timeline-company">
                         ADERE Peneda-Gerês · Portugal
@@ -650,8 +853,9 @@
                     <ul>
 
                         <li>
-                            Designed and taught digital skills courses
-                            adapted to different learning levels and paces.
+                            Designed and taught digital skills
+                            courses adapted to different learning
+                            levels and paces.
                         </li>
 
                     </ul>
@@ -675,12 +879,14 @@
                     <ul>
 
                         <li>
-                            Handled communication with customers and suppliers.
+                            Handled communication with
+                            customers and suppliers.
                         </li>
 
                         <li>
-                            Resolved internal issues and supported daily
-                            administrative operations.
+                            Resolved internal issues and
+                            supported daily administrative
+                            operations.
                         </li>
 
                     </ul>
@@ -706,17 +912,19 @@
                     <ul>
 
                         <li>
-                            Managed customer orders and shipping documentation
-                            and coordinated with internal teams.
+                            Managed customer orders and shipping
+                            documentation and coordinated with
+                            internal teams.
                         </li>
 
                         <li>
-                            Handled customer requests and resolved incidents.
+                            Handled customer requests and
+                            resolved incidents.
                         </li>
 
                         <li>
-                            Analyzed monthly sales performance for the
-                            Portuguese market.
+                            Analyzed monthly sales performance
+                            for the Portuguese market.
                         </li>
 
                     </ul>
@@ -742,14 +950,15 @@
                     <ul>
 
                         <li>
-                            Investigated and resolved payroll incidents for
-                            BP Spain and Portugal using Meta4 PeopleNet.
+                            Investigated and resolved payroll
+                            incidents for BP Spain and Portugal
+                            using Meta4 PeopleNet.
                         </li>
 
                         <li>
                             Took part in rolling out the HR system
-                            in Portugal, adapting processes to local
-                            legal requirements.
+                            in Portugal, adapting processes to
+                            local legal requirements.
                         </li>
 
                     </ul>
@@ -760,7 +969,9 @@
 
         </section>
 
-        <!-- EDUCATION -->
+        <!-- ==========================================
+             EDUCATION
+        =========================================== -->
 
         <section id="education" class="education-section">
 
@@ -782,8 +993,8 @@
 
                 <p class="education-extra">
                     Erasmus exchange in Economics and Business
-                    Administration · Dunărea de Jos University of
-                    Galați, Romania (2007 - 2008)
+                    Administration · Dunărea de Jos University
+                    of Galați, Romania (2007 - 2008)
                 </p>
 
                 <p class="education-languages">
@@ -795,7 +1006,9 @@
 
         </section>
 
-        <!-- CONTACT -->
+        <!-- ==========================================
+             CONTACT
+        =========================================== -->
 
         <section id="contact" class="contact-section">
 
@@ -807,8 +1020,10 @@
             </p>
 
             <p>
-                Based in Portugal · Open to remote roles in Portugal and Spain.
-                Available for hybrid or on-site roles in Braga and Galicia.
+                Based in Portugal · Open to remote roles
+                in Portugal and Spain.
+                Available for hybrid or on-site roles
+                in Braga and Galicia.
             </p>
 
             <div class="contact-links">
@@ -837,12 +1052,15 @@
 
     </main>
 
-    <!-- FOOTER -->
+    <!-- ==========================================
+         FOOTER
+    =========================================== -->
 
     <footer class="footer">
 
         <p>
-            © 2026 Ludovina Magalhães | Data Analytics &amp; Analytics Engineering
+            &copy; 2026 Ludovina Magalhães |
+            Data Analytics &amp; Analytics Engineering
         </p>
 
     </footer>
@@ -850,3 +1068,4 @@
 </body>
 
 </html>
+
