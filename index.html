@@ -18,17 +18,30 @@
 
     <link rel="stylesheet" href="./style.css?v=2027-2">
 
-    <style>
+<style>
 
-        .portfolio-nav-inner {
-            justify-content: center;
-        }
+    .portfolio-nav-inner {
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    .portfolio-nav-links {
+        display: flex;
+        justify-content: flex-end;
+        margin-left: auto;
+    }
+
+    @media (max-width: 768px) {
 
         .portfolio-nav-links {
-            justify-content: center;
+            width: 100%;
+            justify-content: flex-end;
+            flex-wrap: wrap;
         }
 
-    </style>
+    }
+
+</style>
 
 </head>
 
